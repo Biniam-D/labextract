@@ -9523,22 +9523,22 @@ antibiogram organisms=25  gram stain phrases=22
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>MICROBIOLOGY REPORT
-Accession: M25-90952    Status: FINAL
+Accession: M25-49588    Status: FINAL
 Specimen: URINE    Test: URINE CULTURE
-Collected: 07/29/2025 07:47    Reported: 07/31/2025 11:47
+Collected: 07/29/2025 07:47    Reported: 07/31/2025 19:43
 
 CULTURE:
   1. &gt;100,000 ORGANISMS/ML. MORGANELLA MORGANII.
 
 SUSCEPTIBILITY (MIC, mcg/mL): ISOLATE #1 MORGANELLA MORGANII
-  CEFEPIME                    32   R
-  CEFTAZIDIME                 16   R
-  CEFTRIAXONE               =&gt;64   R
+  CEFEPIME                   &lt;=1   S
+  CEFTAZIDIME                &lt;=1   S
+  CEFTRIAXONE                &lt;=1   S
   CIPROFLOXACIN           &lt;=0.25   S
   GENTAMICIN                 &lt;=1   S
-  MEROPENEM                    8   R
+  MEROPENEM               &lt;=0.25   S
   NITROFURANTOIN             128   R
-  PIPERACILLIN/TAZO        =&gt;128   R
+  PIPERACILLIN/TAZO          &lt;=4   S
   TOBRAMYCIN                 &lt;=1   S
   TRIMETHOPRIM/SULFA         &lt;=1   S
 
@@ -9589,27 +9589,22 @@ SUSCEPTIBILITY (MIC, mcg/mL): ISOLATE #1 MORGANELLA MORGANII
    "identification_pending": false,
    "quantity_text": "&gt;100,000 ORGANISMS/ML.",
    "quantity_bucket": "&gt;=100K",
-   "resistance_markers": [
-    {
-     "marker": "CRE",
-     "source": "inferred"
-    }
-   ],
+   "resistance_markers": [],
    "susceptibilities": [
     {
      "antibiotic": "CEFEPIME",
-     "mic": "32",
-     "interpretation": "R"
+     "mic": "&lt;=1",
+     "interpretation": "S"
     },
     {
      "antibiotic": "CEFTAZIDIME",
-     "mic": "16",
-     "interpretation": "R"
+     "mic": "&lt;=1",
+     "interpretation": "S"
     },
     {
      "antibiotic": "CEFTRIAXONE",
-     "mic": "=&gt;64",
-     "interpretation": "R"
+     "mic": "&lt;=1",
+     "interpretation": "S"
     },
     {
      "antibiotic": "CIPROFLOXACIN",
@@ -9623,8 +9618,8 @@ SUSCEPTIBILITY (MIC, mcg/mL): ISOLATE #1 MORGANELLA MORGANII
     },
     {
      "antibiotic": "MEROPENEM",
-     "mic": "8",
-     "interpretation": "R"
+     "mic": "&lt;=0.25",
+     "interpretation": "S"
     },
     {
      "antibiotic": "NITROFURANTOIN",
@@ -9632,7 +9627,10 @@ SUSCEPTIBILITY (MIC, mcg/mL): ISOLATE #1 MORGANELLA MORGANII
      "interpretation": "R"
     },
     {
-     "antibiotic": "PIPERACILLIN/T
+     "antibiotic": "PIPERACILLIN/TAZO",
+     "mic": "&lt;=4",
+     "interpretation": "S"
+    },
 
 Evidence (where each answer is in the text):
   result_status                    chars 52-57: 'FINAL'
@@ -9640,7 +9638,6 @@ Evidence (where each answer is in the text):
   isolates[0].organism             chars 193-212: 'MORGANELLA MORGANII'
   isolates[0].quantity             chars 170-192: '&gt;100,000 ORGANISMS/ML.'
   growth                           chars 193-212: 'MORGANELLA MORGANII'
-  isolates[0].resistance_markers.CRE chars 463-497: 'MEROPENEM                    8   R'
 </pre>
 </div>
 </div>
@@ -9686,7 +9683,7 @@ Evidence (where each answer is in the text):
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>wrote 1000 reports to data/synthetic/reports.jsonl
-{"type_mix": {"blood": 0.253, "fluid": 0.059, "mrsa_screen": 0.08, "respiratory": 0.168, "tissue": 0.045, "urine": 0.279, "wound": 0.116}, "positivity_overall": 0.432, "layouts": {"standard": 260, "compact": 270, "comma": 234, "reference_lab": 236}}
+{"type_mix": {"blood": 0.24, "fluid": 0.083, "mrsa_screen": 0.086, "respiratory": 0.156, "tissue": 0.055, "urine": 0.271, "wound": 0.109}, "positivity_overall": 0.452, "layouts": {"standard": 250, "compact": 262, "comma": 251, "reference_lab": 237}}
 </pre>
 </div>
 </div>
@@ -9694,7 +9691,7 @@ Evidence (where each answer is in the text):
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>wrote 1000 reports to data/synthetic_prevalence_test/reports.jsonl
-{"type_mix": {"blood": 0.511, "fluid": 0.049, "mrsa_screen": 0.094, "respiratory": 0.063, "tissue": 0.006, "urine": 0.24, "wound": 0.037}, "positivity_overall": 0.171, "layouts": {"standard": 240, "compact": 287, "comma": 238, "reference_lab": 235}}
+{"type_mix": {"blood": 0.476, "fluid": 0.051, "mrsa_screen": 0.105, "respiratory": 0.074, "tissue": 0.014, "urine": 0.239, "wound": 0.041}, "positivity_overall": 0.163, "layouts": {"standard": 241, "compact": 258, "comma": 252, "reference_lab": 249}}
 </pre>
 </div>
 </div>
@@ -9767,65 +9764,65 @@ Evidence (where each answer is in the text):
 <tr>
 <th>blood</th>
 <td>0.473</td>
-<td>0.253</td>
-<td>0.511</td>
+<td>0.240</td>
+<td>0.476</td>
 <td>0.05</td>
-<td>0.403</td>
-<td>0.059</td>
+<td>0.400</td>
+<td>0.044</td>
 </tr>
 <tr>
 <th>urine</th>
 <td>0.252</td>
-<td>0.279</td>
-<td>0.240</td>
+<td>0.271</td>
+<td>0.239</td>
 <td>0.27</td>
-<td>0.384</td>
-<td>0.304</td>
+<td>0.376</td>
+<td>0.243</td>
 </tr>
 <tr>
 <th>mrsa_screen</th>
 <td>0.098</td>
-<td>0.080</td>
-<td>0.094</td>
+<td>0.086</td>
+<td>0.105</td>
 <td>0.03</td>
-<td>0.200</td>
-<td>0.021</td>
+<td>0.244</td>
+<td>0.019</td>
 </tr>
 <tr>
 <th>respiratory</th>
 <td>0.078</td>
-<td>0.168</td>
-<td>0.063</td>
+<td>0.156</td>
+<td>0.074</td>
 <td>0.53</td>
-<td>0.482</td>
-<td>0.492</td>
+<td>0.487</td>
+<td>0.446</td>
 </tr>
 <tr>
 <th>fluid</th>
 <td>0.049</td>
-<td>0.059</td>
-<td>0.049</td>
+<td>0.083</td>
+<td>0.051</td>
 <td>0.14</td>
-<td>0.339</td>
-<td>0.143</td>
+<td>0.482</td>
+<td>0.176</td>
 </tr>
 <tr>
 <th>wound</th>
 <td>0.038</td>
-<td>0.116</td>
-<td>0.037</td>
+<td>0.109</td>
+<td>0.041</td>
 <td>0.59</td>
-<td>0.569</td>
-<td>0.622</td>
+<td>0.606</td>
+<td>0.683</td>
 </tr>
 <tr>
 <th>tissue</th>
 <td>0.012</td>
-<td>0.045</td>
-<td>0.006</td>
+<td>0.055</td>
+<td>0.014</td>
 <td>0.83</td>
-<td>0.889</td>
-<td>0.833</td>
+<td>0.927</td>
+<td>0.857</td>
 </tr>
 </tbody>
 </table>
@@ -9856,7 +9853,7 @@ Evidence (where each answer is in the text):
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Overall positivity  demo: 0.173   dev: 0.432   prevalence test: 0.171
+<pre>Overall positivity  demo: 0.173   dev: 0.452   prevalence test: 0.163
 </pre>
 </div>
 </div>
@@ -9901,83 +9898,91 @@ Evidence (where each answer is in the text):
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>compact          270
-standard         260
-reference_lab    236
-comma            234
+<pre>compact          262
+comma            251
+standard         250
+reference_lab    237
 
 ========================= comma =========================
-MICROBIOLOGY RESULT  ACC M25-71644  STATUS F
-SPEC URINE  ORDER URINE CULTURE  COLL 2025-07-03 16:45  RPT 2025-07-04 17:45
+MICROBIOLOGY RESULT  ACC M25-19287  STATUS C
+SPEC URINE  ORDER URINE CULTURE  COLL 2025-02-19 01:54  RPT 2025-02-20 19:49
 
 CX:
-  #1 K.pneumoniae, &gt;100,000 ORGANISMS/ML.
+  #1 ENTEROCOCCUS, 10,000-100,000 ORGANISMS/ML.
+  CORR: PREV RPT BETA STREPTOCOCCUS GROUP B. ISOLATE #1 ID CORRECTED.
 
-AST #1 K.pneumoniae:
-  AMIKACIN S(&lt;=2), AMPICILLIN/SULBACTAM I(16), CEFAZOLIN R(=&gt;64),
-  CEFEPIME S(&lt;=1), CEFTAZIDIME S(&lt;=1), CEFTRIAXONE S(&lt;=1),
-  CIPROFLOXACIN S(0.5), GENTAMICIN S(&lt;=1), MEROPENEM S(&lt;=0.25),
-  NITROFURANTOIN I(64), PIPERACILLIN/TAZO S(16), TOBRAMYCIN R(=&gt;16),
-  TRIMETHOPRIM/SULFA S(&lt;=1)
-
-
-========================= standard =========================
-MICROBIOLOGY REPORT
-Accession: M25-35443    Status: FINAL
-Specimen: URINE    Test: URINE CULTURE
-Collected: 07/26/2025 01:45    Reported: 07/27/2025 03:45
-
-CULTURE:
-  1. &gt;100,000 ORGANISMS/ML. PSEUDOMONAS AERUGINOSA.
-  2. 10,000-100,000 ORGANISMS/ML. YEAST.
-
-SUSCEPTIBILITY (MIC, mcg/mL): ISOLATE #1 PSEUDOMONAS AERUGINOSA
-  AMIKACIN                   &lt;=2   S
-  CEFEPIME                   &lt;=1   S
-  CEFTAZIDIME                 32   R
-  CIPROFLOXACIN                2   I
-  GENTAMICIN                   4   S
-  MEROPENEM                    1   S
-  PIPERACILLIN/TAZO           16   S
-  TOBRAMYCIN                 &lt;=1   S
+AST #1 ENTEROCOCCUS:
+  AMPICILLIN S(0.5), LINEZOLID S(2), NITROFURANTOIN S(&lt;=16),
+  PENICILLIN G S(&lt;=0.12), TETRACYCLINE R(=&gt;32), VANCOMYCIN S(2)
 
 
 ========================= reference_lab =========================
 REFERENCE LABORATORY REPORT - MICROBIOLOGY
 Performed at: Regional Reference Laboratory
-Patient specimen ID: M25-99783
+Patient specimen ID: M25-38534
 Specimen source: URINE
 Test ordered: URINE CULTURE
-Date collected: June 28, 2025    Date reported: July 01, 2025
+Date collected: December 21, 2025    Date reported: December 22, 2025
 Result status: FINAL
 
 CULTURE FINDINGS
-  Organism 1: ENTEROCOCCUS FAECALIS
-    Quantity: &gt;100,000 ORGANISMS/ML.
+  Organism 1: E. COLI
+    Quantity: 50,000-100,000 CFU/mL
 
-ANTIMICROBIAL SUSCEPTIBILITY - ORGANISM 1: ENTEROCOCCUS FAECALIS
-  AMPICILLIN                 &lt;=2   S
-  NITROFURANTOIN            &lt;=16   S
-  TETRACYCLINE              =&gt;16   R
-  VANCOMYCIN                   2   S
+ANTIMICROBIAL SUSCEPTIBILITY - ORGANISM 1: E. COLI
+  AMIKACIN                     8   S
+  AMPICILLIN                   8   S
+  AMPICILLIN/SULBACTAM       &lt;=2   S
+  CEFAZOLIN                  &lt;=4   S
+  CEFEPIME                     2   S
+  CEFTAZIDIME                  4   S
+  CEFTRIAXONE                &lt;=1   S
+  CIPROFLOXACIN              0.5   S
+  GENTAMICIN                 &lt;=1   S
+  MEROPENEM               &lt;=0.25   S
+  NITROFURANTOIN              32   S
+  PIPERACILLIN/TAZO          &lt;=4   S
+  TOBRAMYCIN                 &lt;=1   S
+  TRIMETHOPRIM/SULFA         &lt;=1   S
+
+
+========================= standard =========================
+MICROBIOLOGY REPORT
+Accession: M25-94252    Status: FINAL
+Specimen: URINE    Test: URINE CULTURE
+Collected: 02/02/2025 06:49    Reported: 02/04/2025 00:23
+
+CULTURE:
+  1. &gt;100,000 ORGANISMS/ML. PSEUDOMONAS AERUGINOSA.
+
+SUSCEPTIBILITY (MIC, mcg/mL): ISOLATE #1 PSEUDOMONAS AERUGINOSA
+  AMIKACIN                   &lt;=2   S
+  CEFEPIME                     2   S
+  CEFTAZIDIME                 32   R
+  CIPROFLOXACIN                1   S
+  GENTAMICIN                   4   S
+  MEROPENEM                    1   S
+  PIPERACILLIN/TAZO        =&gt;128   R
+  TOBRAMYCIN                   8   I
 
 
 ========================= compact =========================
-MICRO CULTURE RESULT | Acc# M2519828 | Report status: Final
+MICRO CULTURE RESULT | Acc# M2570341 | Report status: Corrected
 Source: Urine | Procedure: Urine culture
-Coll 07/08/25 1113  Rptd 07/11/25 1113
+Coll 07/20/25 2242  Rptd 07/21/25 2048
 
 Culture result:
-  E.coli - &gt;100,000 ORGANISMS/ML.
+  ESCHERICHIA COLI - &gt;100,000 ORGANISMS/ML.
+  Corrected result - previously reported as YEAST. Current identification is correct.
 
-Sensitivities (E.coli):
-  Amikacin: S (MIC 8)
+Sensitivities (ESCHERICHIA COLI):
+  Amikacin: S (MIC &lt;=2)
   Ampicillin: R (MIC =&gt;32)
   Ampicillin/Sulbactam: S (MIC 8)
   Cefazolin: S (MIC &lt;=4)
-  Cefepime: S (MIC &lt;=1)
+  Cefepime: S (MIC 2)
   Ceftazidime: S (MIC &lt;=1)
-  Ceftriaxone: S (MIC &lt;=1)
+  Ceftriaxone: R (MIC 16)
   Ciprofloxacin: S (MIC 0.5)
   Gentamicin: S (MIC &lt;=1)
   Meropenem: S (MIC &lt;=0.25)
@@ -10026,8 +10031,8 @@ Sensitivities (E.coli):
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>dev              evidence spans checked: 4,460   mismatches: 0
-prevalence test  evidence spans checked: 3,597   mismatches: 0
+<pre>dev              evidence spans checked: 4,575   mismatches: 0
+prevalence test  evidence spans checked: 3,642   mismatches: 0
 </pre>
 </div>
 </div>
@@ -10115,26 +10120,26 @@ prevalence test  evidence spans checked: 3,597   mismatches: 0
 <tr>
 <th rowspan="4" valign="top">dev</th>
 <th>CRE</th>
-<td>1</td>
-<td>2</td>
+<td>0</td>
+<td>3</td>
 </tr>
 <tr>
 <th>ESBL</th>
 <td>0</td>
-<td>15</td>
+<td>8</td>
 </tr>
 <tr>
 <th>MRSA</th>
-<td>8</td>
-<td>31</td>
+<td>11</td>
+<td>33</td>
 </tr>
 <tr>
 <th>VRE</th>
-<td>2</td>
-<td>4</td>
+<td>5</td>
+<td>0</td>
 </tr>
 <tr>
-<th rowspan="4" valign="top">prevalence test</th>
+<th rowspan="3" valign="top">prevalence test</th>
 <th>CRE</th>
 <td>1</td>
 <td>1</td>
@@ -10142,17 +10147,12 @@ prevalence test  evidence spans checked: 3,597   mismatches: 0
 <tr>
 <th>ESBL</th>
 <td>0</td>
-<td>5</td>
+<td>1</td>
 </tr>
 <tr>
 <th>MRSA</th>
-<td>8</td>
-<td>6</td>
-</tr>
-<tr>
-<th>VRE</th>
 <td>4</td>
-<td>1</td>
+<td>11</td>
 </tr>
 </tbody>
 </table>
@@ -10164,7 +10164,7 @@ prevalence test  evidence spans checked: 3,597   mismatches: 0
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>ESBL labeled as inferred: 0
 CRE on non-Enterobacterales: 0
-Rejected specimens: 10 | all Final + Not performed: True | all sputum: True
+Rejected specimens: 12 | all Final + Not performed: True | all sputum: True
 </pre>
 </div>
 </div>
@@ -10232,37 +10232,37 @@ Rejected specimens: 10 | all Final + Not performed: True | all sputum: True
 <tr>
 <th>Yeast</th>
 <td>0.29</td>
-<td>0.31</td>
+<td>0.27</td>
 </tr>
 <tr>
 <th>Escherichia coli</th>
 <td>0.19</td>
-<td>0.17</td>
+<td>0.18</td>
 </tr>
 <tr>
 <th>Enterococcus species</th>
 <td>0.12</td>
-<td>0.16</td>
+<td>0.11</td>
 </tr>
 <tr>
 <th>Pseudomonas aeruginosa</th>
 <td>0.10</td>
-<td>0.13</td>
+<td>0.11</td>
 </tr>
 <tr>
 <th>Klebsiella pneumoniae</th>
 <td>0.08</td>
-<td>0.05</td>
+<td>0.07</td>
 </tr>
 <tr>
 <th>Gram Positive Bacteria</th>
 <td>0.04</td>
-<td>0.03</td>
+<td>0.04</td>
 </tr>
 <tr>
 <th>Citrobacter freundii complex</th>
 <td>0.03</td>
-<td>0.03</td>
+<td>0.05</td>
 </tr>
 <tr>
 <th>Coagulase-negative Staphylococcus</th>
@@ -10333,42 +10333,57 @@ Rejected specimens: 10 | all Final + Not performed: True | all sputum: True
 <tbody>
 <tr>
 <th>abbreviation</th>
-<td>324</td>
 <td>346</td>
+<td>349</td>
+</tr>
+<tr>
+<th>below_threshold</th>
+<td>36</td>
+<td>28</td>
+</tr>
+<tr>
+<th>cancelled</th>
+<td>14</td>
+<td>14</td>
 </tr>
 <tr>
 <th>ceph_r_without_esbl</th>
 <td>8</td>
-<td>4</td>
+<td>5</td>
 </tr>
 <tr>
 <th>contamination</th>
-<td>64</td>
-<td>52</td>
+<td>68</td>
+<td>72</td>
 </tr>
 <tr>
 <th>corrected</th>
-<td>35</td>
-<td>18</td>
+<td>49</td>
+<td>19</td>
 </tr>
 <tr>
 <th>id_pending</th>
-<td>45</td>
-<td>20</td>
+<td>51</td>
+<td>22</td>
 </tr>
 <tr>
 <th>inferred_marker</th>
-<td>11</td>
-<td>13</td>
+<td>16</td>
+<td>5</td>
+</tr>
+<tr>
+<th>mixed_flora</th>
+<td>15</td>
+<td>4</td>
 </tr>
 <tr>
 <th>negation</th>
-<td>64</td>
-<td>92</td>
+<td>65</td>
+<td>103</td>
 </tr>
 <tr>
 <th>rejected_specimen</th>
-<td>8</td>
+<td>10</td>
 <td>2</td>
 </tr>
 </tbody>
@@ -10417,127 +10432,131 @@ Rejected specimens: 10 | all Final + Not performed: True | all sputum: True
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>====================================================================== SYN-00001 layout: comma tags: abbreviation, id_pending
-MICROBIOLOGY RESULT  ACC M25-40495  STATUS P
-SPEC Mini-BAL  ORDER RESPIRATORY CULTURE  COLL 2025-03-10 05:26  RPT 2025-03-11 14:26
+MICROBIOLOGY RESULT  ACC M25-88907  STATUS P
+SPEC Mini-BAL  ORDER RESPIRATORY CULTURE  COLL 2025-03-10 05:26  RPT 2025-03-11 05:40
 
 SMEAR:
   1+ (&lt;1 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. NO MICROORGANISMS
   SEEN.
 
 CX:
-  #1 BUDDING YEAST, RARE GROWTH
+  #1 BUDDING YEAST, SPARSE GROWTH
     ID TO FOLLOW.
-  MODERATE GROWTH Commensal Respiratory Flora.
 
-====================================================================== SYN-00004 layout: comma tags: abbreviation, contamination
-MICROBIOLOGY RESULT  ACC M25-93227  STATUS F
-SPEC URINE  ORDER URINE CULTURE  COLL 2025-02-21 23:50  RPT 2025-02-24 09:50
+====================================================================== SYN-00007 layout: comma tags: negation
+MICROBIOLOGY RESULT  ACC M25-84364  STATUS F
+SPEC MRSA SCREEN  ORDER MRSA SCREEN  COLL 2025-08-12 22:11  RPT 2025-08-14 09:14
 
 CX:
-  MIXED BACTERIAL FLORA ( &gt;= 3 COLONY TYPES), CONSISTENT WITH SKIN AND/OR
-  GENITAL CONTAMINATION.
-
-====================================================================== SYN-00012 layout: standard tags: abbreviation, negation
-MICROBIOLOGY REPORT
-Accession: M25-40982    Status: FINAL
-Specimen: MRSA SCREEN    Test: MRSA SCREEN
-Collected: 03/09/2025 21:53    Reported: 03/12/2025 17:53
-
-CULTURE:
   No MRSA isolated.
 
-====================================================================== SYN-00077 layout: reference_lab tags: abbreviation, corrected
-REFERENCE LABORATORY REPORT - MICROBIOLOGY
-Performed at: Regional Reference Laboratory
-Patient specimen ID: M25-41133
-Specimen source: TISSUE
-Test ordered: TISSUE CULTURE
-Date collected: September 23, 2025    Date reported: September 25, 2025
-Result status: AMENDED
+====================================================================== SYN-00010 layout: comma tags: abbreviation, corrected
+MICROBIOLOGY RESULT  ACC M25-19287  STATUS C
+SPEC URINE  ORDER URINE CULTURE  COLL 2025-02-19 01:54  RPT 2025-02-20 19:49
 
-CULTURE FINDINGS
-  Organism 1: ENTEROBACTER CLOACAE COMPLEX
-    Quantity: HEAVY GROWTH
-  AMENDED REPORT: Organism 1 was previously reported as BETA
-  STREPTOCOCCUS GROUP B. The identification above replaces it.
+CX:
+  #1 ENTEROCOCCUS, 10,000-100,000 ORGANISMS/ML.
+  CORR: PREV RPT BETA STREPTOCOCCUS GROUP B. ISOLATE #1 ID CORRECTED.
 
-ANTIMICROBIAL SUSCEPTIBILITY - ORGANISM 1: ENTEROBACTER CLOACAE COMPLEX
-  AMIKACIN                    16   S
-  CEFEPIME                    32   R
-  CEFTAZIDIME                 16   R
-  CEFTRIAXONE               =&gt;64   R
-  CIPROFLOXACIN              =&gt;4   R
-  GENTAMICIN                =&gt;16   R
-  MEROPENEM               &lt;=0.25   S
-  PIPERACILLIN/TAZO           64   I
-  TOBRAMYCIN                =&gt;16   R
-  TRIMETHOPRIM/SULFA        =&gt;16   R
+AST #1 ENTEROCOCCUS:
+  AMPICILLIN S(0.5), LINEZOLID S(2), NITROFURANTOIN S(&lt;=16),
+  PENICILLIN G S(&lt;=0.12), TETRACYCLINE R(=&gt;32), VANCOMYCIN S(2)
 
-====================================================================== SYN-00176 layout: standard tags: inferred_marker
+====================================================================== SYN-00012 layout: standard tags: below_threshold
 MICROBIOLOGY REPORT
-Accession: M25-46899    Status: FINAL
-Specimen: SPUTUM    Test: RESPIRATORY CULTURE
-Collected: 07/13/2025 03:50    Reported: 07/15/2025 17:50
-
-GRAM STAIN:
-  1+ (&lt;1 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. NO MICROORGANISMS SEEN.
+Accession: M25-38016    Status: FINAL
+Specimen: URINE    Test: URINE CULTURE
+Collected: 05/02/2025 02:29    Reported: 05/04/2025 05:00
 
 CULTURE:
-  1. SPARSE GROWTH STENOTROPHOMONAS MALTOPHILIA.
-  2. MODERATE GROWTH STAPH AUREUS COAG +.
-  MODERATE GROWTH Commensal Respiratory Flora.
+  &lt;10,000 organisms/ml.
 
-SUSCEPTIBILITY (MIC, mcg/mL): ISOLATE #1 STENOTROPHOMONAS MALTOPHILIA
-  TRIMETHOPRIM/SULFA         &lt;=1   S
-
-SUSCEPTIBILITY (MIC, mcg/mL): ISOLATE #2 STAPH AUREUS COAG +
-  CLINDAMYCIN             &lt;=0.25   S
-  ERYTHROMYCIN               =&gt;8   R
-  GENTAMICIN               &lt;=0.5   S
-  LEVOFLOXACIN            &lt;=0.12   S
-  OXACILLIN                  =&gt;4   R
-  RIFAMPIN                 &lt;=0.5   S
-  TETRACYCLINE              =&gt;16   R
-  TRIMETHOPRIM/SULFA       &lt;=0.5   S
-  VANCOMYCIN               &lt;=0.5   S
-
-====================================================================== SYN-00195 layout: standard tags: rejected_specimen
+====================================================================== SYN-00019 layout: standard tags: contamination
 MICROBIOLOGY REPORT
-Accession: M25-96725    Status: FINAL
-Specimen: SPUTUM    Test: RESPIRATORY CULTURE
-Collected: 08/08/2025 06:23    Reported: 08/10/2025 04:23
-
-GRAM STAIN:
-  &gt;25 PMNs and &gt;10 epithelial cells/100X field. Gram stain indicates extensive contamination with upper respiratory secretions. Bacterial culture results are invalid. PLEASE SUBMIT ANOTHER SPECIMEN.
+Accession: M25-97062    Status: FINAL
+Specimen: URINE    Test: URINE CULTURE
+Collected: 05/24/2025 11:26    Reported: 05/25/2025 11:53
 
 CULTURE:
-  CULTURE NOT PERFORMED. Specimen rejected due to poor quality (see gram stain).
+  MIXED BACTERIAL FLORA ( &gt;= 3 COLONY TYPES), CONSISTENT WITH SKIN AND/OR GENITAL CONTAMINATION.
 
-====================================================================== SYN-00347 layout: compact tags: ceph_r_without_esbl
-MICRO CULTURE RESULT | Acc# M2583306 | Report status: Final
-Source: Sputum | Procedure: Respiratory culture
-Coll 08/10/25 0717  Rptd 08/12/25 1017
-
-Gram stain:
-  &gt;25 PMNs and &lt;10 epithelial cells/100X field. 4+ (&gt;10 per 1000X FIELD): GRAM NEGATIVE ROD(S).
+====================================================================== SYN-00025 layout: compact tags: cancelled
+MICRO CULTURE RESULT | Acc# M2566179 | Report status: Final
+Source: Bronchoalveolar Lavage | Procedure: Respiratory culture
+Coll 10/14/25 2200  Rptd 10/17/25 1105
 
 Culture result:
-  KLEBSIELLA PNEUMONIAE - MODERATE GROWTH
-  YEAST - SPARSE GROWTH
+  TEST CANCELLED, PATIENT CREDITED.
 
-Sensitivities (KLEBSIELLA PNEUMONIAE):
-  Amikacin: S (MIC &lt;=2)
-  Ampicillin/Sulbactam: S (MIC 8)
-  Cefazolin: R (MIC =&gt;64)
-  Cefepime: S (MIC &lt;=1)
-  Ceftazidime: S (MIC &lt;=1)
-  Ceftriaxone: R (MIC =&gt;64)
-  Ciprofloxacin: S (MIC &lt;=0.25)
-  Gentamicin: S (MIC &lt;=1)
-  Meropenem: S (MIC &lt;=0.25)
-  Piperacillin/Tazo: S (MIC &lt;=4)
-  Tobramycin: S (MIC &lt;=1)
-  Trimethoprim/Sulfa: S (MIC &lt;=1)
+====================================================================== SYN-00027 layout: compact tags: rejected_specimen
+MICRO CULTURE RESULT | Acc# M2585849 | Report status: Final
+Source: Sputum | Procedure: Respiratory culture
+Coll 03/25/25 0936  Rptd 03/26/25 1155
+
+Gram stain:
+  &gt;25 PMNs and &gt;10 epithelial cells/100X field. Gram stain indicates extensive contamination with
+  upper respiratory secretions. Bacterial culture results are invalid. PLEASE SUBMIT ANOTHER
+  SPECIMEN.
+
+Culture result:
+  CULTURE NOT PERFORMED. Specimen rejected due to poor quality (see gram stain).
+
+====================================================================== SYN-00060 layout: comma tags: abbreviation, corrected, inferred_marker
+MICROBIOLOGY RESULT  ACC M25-96363  STATUS C
+SPEC SPUTUM  ORDER RESPIRATORY CULTURE  COLL 2025-06-11 07:51  RPT 2025-06-14 06:37
+
+CX:
+  #1 S. AUREUS, MODERATE GROWTH
+  #2 ESCHERICHIA COLI, SPARSE GROWTH
+  CORR: PREV RPT STREPTOCOCCUS PNEUMONIAE. ISOLATE #1 ID CORRECTED.
+  SPARSE GROWTH Commensal Respiratory Flora.
+
+AST #1 S. AUREUS:
+  CLINDAMYCIN R(=&gt;8), ERYTHROMYCIN S(&lt;=0.25), GENTAMICIN S(&lt;=0.5),
+  LEVOFLOXACIN S(&lt;=0.12), OXACILLIN R(=&gt;4), RIFAMPIN S(&lt;=0.5),
+  TETRACYCLINE S(&lt;=1), TRIMETHOPRIM/SULFA S(&lt;=0.5), VANCOMYCIN S(&lt;=0.5)
+
+AST #2 ESCHERICHIA COLI:
+  AMIKACIN S(8), AMPICILLIN R(=&gt;32), AMPICILLIN/SULBACTAM S(8),
+  CEFAZOLIN R(=&gt;64), CEFEPIME R(=&gt;64), CEFTAZIDIME R(16), CEFTRIAXONE R(=&gt;64),
+  CIPROFLOXACIN R(=&gt;4), GENTAMICIN S(2), MEROPENEM S(&lt;=0.25),
+  PIPERACILLIN/TAZO S(&lt;=4), TOBRAMYCIN S(2), TRIMETHOPRIM/SULFA S(&lt;=1)
+  ESBL CONFIRM POS
+
+====================================================================== SYN-00090 layout: comma tags: ceph_r_without_esbl
+MICROBIOLOGY RESULT  ACC M25-99783  STATUS F
+SPEC URINE  ORDER URINE CULTURE  COLL 2025-07-30 22:22  RPT 2025-08-01 09:52
+
+CX:
+  #1 ESCHERICHIA COLI, &gt;100,000 ORGANISMS/ML.
+
+AST #1 ESCHERICHIA COLI:
+  AMIKACIN S(8), AMPICILLIN S(8), AMPICILLIN/SULBACTAM S(4), CEFAZOLIN S(&lt;=4),
+  CEFEPIME S(&lt;=1), CEFTAZIDIME S(&lt;=1), CEFTRIAXONE R(16), CIPROFLOXACIN R(=&gt;4),
+  GENTAMICIN S(&lt;=1), MEROPENEM S(&lt;=0.25), NITROFURANTOIN S(32),
+  PIPERACILLIN/TAZO S(&lt;=4), TOBRAMYCIN R(=&gt;16), TRIMETHOPRIM/SULFA S(&lt;=1)
+
+====================================================================== SYN-00215 layout: reference_lab tags: abbreviation, mixed_flora
+REFERENCE LABORATORY REPORT - MICROBIOLOGY
+Performed at: Regional Reference Laboratory
+Patient specimen ID: M25-17531
+Specimen source: PERITONEAL FLUID
+Test ordered: FLUID CULTURE
+Date collected: October 19, 2025    Date reported: October 23, 2025
+Result status: FINAL
+
+DIRECT GRAM STAIN
+  1+ (&lt;1 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. NO
+  MICROORGANISMS SEEN. This is a concentrated smear made by
+  cytospin method, please refer to hematology for a quantitative
+  white blood cell count.
+
+CULTURE FINDINGS
+  This culture contains mixed bacterial types (&gt;=3) so an
+  abbreviated workup is performed. Any growth of P.aeruginosa,
+  S.aureus and beta hemolytic streptococci will be reported. IF
+  THESE BACTERIA ARE NOT REPORTED, THEY ARE NOT PRESENT in this
+  culture.
 
 </pre>
 </div>

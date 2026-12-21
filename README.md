@@ -29,13 +29,13 @@ python scripts/generate_reports.py data/profile/demo_profile.json data/synthetic
 
 Each line of `reports.jsonl` has `report_id`, `layout`, `text`, `labels` and `tags`.
 
-`labels` fields: `layout`, `report_type`, `specimen_type`, `result_status` (Final, Preliminary, Corrected), `growth` (Growth, No growth, Normal flora only, Contaminated, Not performed), `contamination_flag`, `isolates[]`, `gram_stain`, `critical_call` and `evidence`.
+`labels` fields: `layout`, `report_type`, `specimen_type`, `result_status` (Final, Preliminary, Corrected), `growth` (Growth, No growth, Normal flora only, Mixed flora, Below threshold, Contaminated, Not performed), `contamination_flag`, `isolates[]`, `gram_stain`, `critical_call` and `evidence`.
 
 Each isolate has `organism`, `morphology`, `identification_pending`, `quantity_text`, `quantity_bucket`, `susceptibilities[]` and `resistance_markers[]`. Each marker is `{"marker": "MRSA", "source": "stated" | "inferred"}`.
 
 `evidence` maps a field path (for example `isolates[0].organism` or `isolates[0].resistance_markers.MRSA`) to the start and end character offsets and the exact text. In wrapped layouts, an evidence span can include a line break.
 
-`tags` mark the hard cases: `abbreviation`, `negation`, `contamination`, `id_pending`, `corrected`, `inferred_marker`, `ceph_r_without_esbl`, `rejected_specimen`.
+`tags` mark the hard cases: `abbreviation`, `negation`, `contamination`, `cancelled`, `mixed_flora`, `below_threshold`, `id_pending`, `corrected`, `inferred_marker`, `ceph_r_without_esbl`, `rejected_specimen`.
 
 ## Report layouts
 
@@ -54,6 +54,14 @@ Each report uses one of four layouts, chosen at random and recorded in `layout`:
 - **ESBL** is labeled only when the text says ESBL or there is an ESBL confirmation row. It is never inferred from ceftriaxone or other 3rd-generation cephalosporin resistance, because AmpC producers are resistant too. Reports with ceftriaxone R and no ESBL statement are tagged `ceph_r_without_esbl` and must not be labeled ESBL.
 - **CRE** is labeled only when stated or when a carbapenem is R. CRE is a group (Enterobacterales such as *E. coli*, *Klebsiella*, *Enterobacter*), not one organism. Carbapenem-resistant *Pseudomonas* or *Acinetobacter* is not CRE.
 - **Rejected specimens.** Only expectorated sputum can be rejected for upper respiratory contamination. A rejected specimen has status Final, no culture result, and `growth` = Not performed.
+- **Cultures with no reported isolate are labeled by what the text says**, not by which demo phrase list it came from:
+    - contamination wording ("consistent with skin and/or genital contamination", "contamination with mixed fecal flora"): Contaminated, `contamination_flag` true
+    - "TEST CANCELLED" or "TEST NOT PERFORMED": Not performed
+    - "mixed bacterial types (>=3)... abbreviated workup": Mixed flora
+    - "<10,000 organisms/ml" or "No significant growth": Below threshold (bacteria grew, below the reporting threshold)
+    - "Commensal Respiratory Flora" with a quantity: Normal flora only
+    - "NO GROWTH" (including "NO GROWTH, <1000 CFU/ml"): No growth
+- **ESBL panels** show every reported cephalosporin and ampicillin as R, matching the ESBL comments.
 - A corrected or amended report is labeled with the corrected organism, not the one previously reported.
 - An isolate with identification pending has `organism: null` and a `morphology` from the gram stain.
 
@@ -68,7 +76,7 @@ Each report uses one of four layouts, chosen at random and recorded in `layout`:
 From the MIMIC-IV demo:
 - Specimen sources per culture type, and organism frequencies per culture type
 - Positivity rate and number of isolates per positive culture (used as-is in the prevalence-matched set)
-- Antibiotic panels per organism, S/I/R frequencies and MIC strings
+- Antibiotic panels per organism, S/I/R frequencies and MIC strings (a drug with no MIC observed for that result is left out of the panel)
 - All negative, contamination, commensal flora, abbreviated workup and gram stain phrases
 
 Authored in `generate_reports.py`:
@@ -76,6 +84,7 @@ Authored in `generate_reports.py`:
 - For the development set only: the culture-type mix and a 40% minimum positivity
 - Quantity bins (the demo's quantity column is empty)
 - Organism abbreviations, preliminary and corrected report wording, the blood culture contaminant comment and critical-value call text
+- Timing: times to positivity of 9-40 hours; critical calls 15-90 minutes after the culture flags positive; final negative blood cultures reported at 5 days; other finals at 1-3 days (tissue and fluids up to 4); preliminaries at about 1 day
 - Marker comments and the ESBL confirmation row; the ESBL rate among ceftriaxone-R isolates (70%); a 4% CRE rate in Enterobacterales (the demo has no CRE)
 
 ## Limits that must be disclosed with any results

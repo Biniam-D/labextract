@@ -1,283 +1,255 @@
 ===== PRV-00001  layout: standard  tags: contamination
 MICROBIOLOGY REPORT
-Accession: M25-71495    Status: FINAL
+Accession: M25-30628    Status: FINAL
 Specimen: URINE    Test: URINE CULTURE
-Collected: 12/26/2025 11:10    Reported: 12/27/2025 08:10
+Collected: 12/26/2025 11:10    Reported: 12/28/2025 14:02
 
 CULTURE:
   MIXED BACTERIAL FLORA ( >= 3 COLONY TYPES), CONSISTENT WITH SKIN AND/OR GENITAL CONTAMINATION.
 
-===== PRV-00002  layout: compact  tags: none
-MICRO CULTURE RESULT | Acc# M2545950 | Report status: Final
-Source: Mini-Bal | Procedure: Respiratory culture
-Coll 11/21/25 1053  Rptd 11/22/25 0953
+===== PRV-00002  layout: compact  tags: abbreviation, id_pending
+MICRO CULTURE RESULT | Acc# M2532050 | Report status: Prelim
+Source: Fluid,Other | Procedure: Fluid culture
+Coll 07/19/25 1721  Rptd 07/20/25 1421
+
+Gram stain:
+  4+ (>10 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. NO MICROORGANISMS SEEN.
 
 Culture result:
-  YEAST - SPARSE GROWTH
-  Commensal Respiratory Flora Absent.
+  GRAM POSITIVE COCCI. IN PAIRS AND CLUSTERS - MODERATE GROWTH
+    ID/AST to follow.
 
-===== PRV-00003  layout: reference_lab  tags: none
+===== PRV-00003  layout: compact  tags: abbreviation
+MICRO CULTURE RESULT | Acc# M2590120 | Report status: Final
+Source: Blood Culture | Procedure: Blood culture, routine
+Coll 02/27/25 0813  Rptd 03/04/25 0855
+
+Culture result:
+  NO GROWTH.
+
+===== PRV-00004  layout: standard  tags: none
+MICROBIOLOGY REPORT
+Accession: M25-39369    Status: FINAL
+Specimen: BLOOD CULTURE    Test: BLOOD CULTURE, ROUTINE
+Collected: 12/06/2025 15:21    Reported: 12/11/2025 17:27
+
+CULTURE:
+  NO GROWTH.
+
+===== PRV-00005  layout: reference_lab  tags: abbreviation
 REFERENCE LABORATORY REPORT - MICROBIOLOGY
 Performed at: Regional Reference Laboratory
-Patient specimen ID: M25-83368
+Patient specimen ID: M25-17923
 Specimen source: BLOOD CULTURE
 Test ordered: BLOOD CULTURE, ROUTINE
-Date collected: September 08, 2025    Date reported: September 11, 2025
+Date collected: October 06, 2025    Date reported: October 11, 2025
 Result status: FINAL
 
 CULTURE FINDINGS
   NO GROWTH.
 
-===== PRV-00004  layout: reference_lab  tags: abbreviation
+===== PRV-00006  layout: standard  tags: none
+MICROBIOLOGY REPORT
+Accession: M25-56126    Status: FINAL
+Specimen: BLOOD CULTURE    Test: BLOOD CULTURE, ROUTINE
+Collected: 11/08/2025 16:04    Reported: 11/12/2025 11:17
+
+CULTURE:
+  Positive in 2 of 2 sets. Time to positivity 40 hours.
+  1. KLEBSIELLA PNEUMONIAE.
+
+SUSCEPTIBILITY (MIC, mcg/mL): ISOLATE #1 KLEBSIELLA PNEUMONIAE
+  AMIKACIN                   <=2   S
+  AMPICILLIN/SULBACTAM        16   I
+  CEFAZOLIN                  <=4   S
+  CEFEPIME                   <=1   S
+  CEFTAZIDIME                <=1   S
+  CEFTRIAXONE                <=1   S
+  CIPROFLOXACIN              0.5   S
+  GENTAMICIN                =>16   R
+  MEROPENEM               <=0.25   S
+  PIPERACILLIN/TAZO            8   S
+  TOBRAMYCIN                 <=1   S
+  TRIMETHOPRIM/SULFA         <=1   S
+
+CRITICAL VALUE: Positive blood culture called to RN M. OKAFOR (ED) at 09:17.
+
+===== PRV-00007  layout: comma  tags: none
+MICROBIOLOGY RESULT  ACC M25-30160  STATUS F
+SPEC URINE  ORDER URINE CULTURE  COLL 2025-04-07 21:20  RPT 2025-04-08 22:03
+
+CX:
+  #1 MICROCOCCUS/STOMATOCOCCUS SPECIES, >100,000 ORGANISMS/ML.
+
+===== PRV-00008  layout: reference_lab  tags: none
 REFERENCE LABORATORY REPORT - MICROBIOLOGY
 Performed at: Regional Reference Laboratory
-Patient specimen ID: M25-46402
+Patient specimen ID: M25-80612
 Specimen source: BLOOD CULTURE
 Test ordered: BLOOD CULTURE, ROUTINE
-Date collected: July 25, 2025    Date reported: July 27, 2025
+Date collected: May 05, 2025    Date reported: May 07, 2025
 Result status: PRELIMINARY
 
 CULTURE FINDINGS
   NO GROWTH TO DATE. Culture will be held for 5 days.
 
-===== PRV-00005  layout: reference_lab  tags: contamination
+===== PRV-00009  layout: compact  tags: negation
+MICRO CULTURE RESULT | Acc# M2517889 | Report status: Prelim
+Source: Mrsa Screen | Procedure: Mrsa screen
+Coll 06/25/25 0429  Rptd 06/26/25 0301
+
+Culture result:
+  No MRSA isolated.
+
+===== PRV-00010  layout: reference_lab  tags: abbreviation, contamination
 REFERENCE LABORATORY REPORT - MICROBIOLOGY
 Performed at: Regional Reference Laboratory
-Patient specimen ID: M25-39369
+Patient specimen ID: M25-75257
 Specimen source: URINE
 Test ordered: URINE CULTURE
-Date collected: June 16, 2025    Date reported: June 18, 2025
+Date collected: April 05, 2025    Date reported: April 08, 2025
 Result status: FINAL
 
 CULTURE FINDINGS
   Culture workup discontinued. Further incubation showed
-  contamination with mixed skin/genital flora. Clinical
-  significance of isolate(s) uncertain. Interpret with caution.
+  contamination with mixed fecal flora. Clinical significance of
+  isolate(s) uncertain. Interpret with caution.
 
-===== PRV-00006  layout: compact  tags: negation
-MICRO CULTURE RESULT | Acc# M2517923 | Report status: Final
+===== PRV-00011  layout: compact  tags: negation
+MICRO CULTURE RESULT | Acc# M2523633 | Report status: Final
 Source: Mrsa Screen | Procedure: Mrsa screen
-Coll 08/14/25 1007  Rptd 08/17/25 0807
+Coll 06/10/25 0611  Rptd 06/12/25 0933
 
 Culture result:
   No MRSA isolated.
 
-===== PRV-00007  layout: standard  tags: negation
-MICROBIOLOGY REPORT
-Accession: M25-43094    Status: FINAL
-Specimen: MRSA SCREEN    Test: MRSA SCREEN
-Collected: 05/30/2025 06:30    Reported: 06/02/2025 04:30
-
-CULTURE:
-  No MRSA isolated.
-
-===== PRV-00008  layout: compact  tags: inferred_marker
-MICRO CULTURE RESULT | Acc# M2559019 | Report status: Final
-Source: Tissue | Procedure: Tissue culture
-Coll 06/12/25 0222  Rptd 06/14/25 0322
-
-Gram stain:
-  1+ (<1 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. 1+ (<1 per 1000X FIELD): GRAM POSITIVE
-  COCCI. IN PAIRS AND CLUSTERS.
+===== PRV-00012  layout: compact  tags: none
+MICRO CULTURE RESULT | Acc# M2568383 | Report status: Final
+Source: Blood Culture | Procedure: Blood culture, routine
+Coll 08/07/25 0928  Rptd 08/12/25 1013
 
 Culture result:
-  STAPH AUREUS COAG + - MODERATE GROWTH
-  LACTOBACILLUS SPECIES - SPARSE GROWTH
-  This culture contains mixed bacterial types (>=3) so an abbreviated workup is performed. Any
-  growth of P.aeruginosa, S.aureus and beta hemolytic streptococci will be reported. IF THESE
-  BACTERIA ARE NOT REPORTED, THEY ARE NOT PRESENT in this culture.
+  NO GROWTH.
 
-Sensitivities (STAPH AUREUS COAG +):
-  Clindamycin: R (MIC =>8)
-  Erythromycin: S (MIC <=0.25)
-  Gentamicin: S (MIC <=0.5)
-  Levofloxacin: R (MIC =>8)
-  Oxacillin: R (MIC =>4)
-  Rifampin: S (MIC <=0.5)
-  Tetracycline: S (MIC <=1)
-  Trimethoprim/Sulfa: S (MIC <=0.5)
-  Vancomycin: S (MIC <=0.5)
-
-Sensitivities (LACTOBACILLUS SPECIES):
-  Ampicillin: S (MIC 1)
-  Gentamicin: S (MIC 2)
-  Penicillin G: S (MIC 0.5)
-
-===== PRV-00009  layout: reference_lab  tags: none
-REFERENCE LABORATORY REPORT - MICROBIOLOGY
-Performed at: Regional Reference Laboratory
-Patient specimen ID: M25-27665
-Specimen source: URINE
-Test ordered: URINE CULTURE
-Date collected: November 19, 2025    Date reported: November 21, 2025
-Result status: PRELIMINARY
-
-CULTURE FINDINGS
-  Organism 1: YEAST
-    Quantity: >100,000 ORGANISMS/ML.
-
-===== PRV-00010  layout: comma  tags: none
-MICROBIOLOGY RESULT  ACC M25-90081  STATUS P
-SPEC BLOOD CULTURE  ORDER BLOOD CULTURE, ROUTINE  COLL 2025-08-12 13:12  RPT 2025-08-14 09:12
+===== PRV-00013  layout: comma  tags: abbreviation
+MICROBIOLOGY RESULT  ACC M25-90871  STATUS P
+SPEC BLOOD CULTURE  ORDER BLOOD CULTURE, ROUTINE  COLL 2025-03-20 12:00  RPT 2025-03-21 12:14
 
 CX:
   NO GROWTH TO DATE. Culture will be held for 5 days.
 
-===== PRV-00011  layout: comma  tags: none
-MICROBIOLOGY RESULT  ACC M25-53518  STATUS F
-SPEC URINE  ORDER URINE CULTURE  COLL 2025-12-29 12:56  RPT 2025-12-30 10:56
-
-CX:
-  NO GROWTH.
-
-===== PRV-00012  layout: compact  tags: abbreviation
-MICRO CULTURE RESULT | Acc# M2574706 | Report status: Final
-Source: Blood Culture | Procedure: Blood culture, routine
-Coll 06/10/25 2022  Rptd 06/12/25 1422
-
-Culture result:
-  NO GROWTH.
-
-===== PRV-00013  layout: compact  tags: none
-MICRO CULTURE RESULT | Acc# M2570180 | Report status: Final
-Source: Peritoneal Fluid | Procedure: Fluid culture
-Coll 11/21/25 0827  Rptd 11/22/25 0927
-
-Gram stain:
-  NO POLYMORPHONUCLEAR LEUKOCYTES SEEN. NO MICROORGANISMS SEEN.
-
-Culture result:
-  NO GROWTH.
-
-===== PRV-00014  layout: standard  tags: none
-MICROBIOLOGY REPORT
-Accession: M25-10711    Status: FINAL
-Specimen: BLOOD CULTURE    Test: BLOOD CULTURE, ROUTINE
-Collected: 04/13/2025 05:52    Reported: 04/15/2025 16:52
-
-CULTURE:
-  NO GROWTH.
-
-===== PRV-00015  layout: standard  tags: negation
-MICROBIOLOGY REPORT
-Accession: M25-17526    Status: FINAL
-Specimen: MRSA SCREEN    Test: MRSA SCREEN
-Collected: 07/11/2025 20:34    Reported: 07/14/2025 01:34
-
-CULTURE:
-  No MRSA isolated.
-
-===== PRV-00016  layout: reference_lab  tags: negation
+===== PRV-00014  layout: reference_lab  tags: abbreviation, below_threshold
 REFERENCE LABORATORY REPORT - MICROBIOLOGY
 Performed at: Regional Reference Laboratory
-Patient specimen ID: M25-44063
-Specimen source: MRSA SCREEN
-Test ordered: MRSA SCREEN
-Date collected: May 26, 2025    Date reported: May 28, 2025
-Result status: PRELIMINARY
-
-CULTURE FINDINGS
-  No MRSA isolated.
-
-===== PRV-00017  layout: reference_lab  tags: abbreviation
-REFERENCE LABORATORY REPORT - MICROBIOLOGY
-Performed at: Regional Reference Laboratory
-Patient specimen ID: M25-71646
-Specimen source: BLOOD CULTURE
-Test ordered: BLOOD CULTURE, ROUTINE
-Date collected: March 30, 2025    Date reported: April 01, 2025
+Patient specimen ID: M25-98629
+Specimen source: URINE
+Test ordered: URINE CULTURE
+Date collected: July 11, 2025    Date reported: July 13, 2025
 Result status: FINAL
 
 CULTURE FINDINGS
-  NO GROWTH.
+  <10,000 organisms/ml.
 
-===== PRV-00018  layout: standard  tags: none
-MICROBIOLOGY REPORT
-Accession: M25-33087    Status: FINAL
-Specimen: URINE    Test: URINE CULTURE
-Collected: 09/06/2025 10:22    Reported: 09/07/2025 14:22
-
-CULTURE:
-  1. >100,000 CFU/mL ESCHERICHIA COLI.
-
-SUSCEPTIBILITY (MIC, mcg/mL): ISOLATE #1 ESCHERICHIA COLI
-  AMIKACIN                   <=2   S
-  AMPICILLIN                =>32   R
-  AMPICILLIN/SULBACTAM         4   S
-  CEFAZOLIN                   16   R
-  CEFEPIME                   <=1   S
-  CEFTAZIDIME                 16   R
-  CEFTRIAXONE                 32   R
-  CIPROFLOXACIN              0.5   S
-  GENTAMICIN                   2   S
-  MEROPENEM               <=0.25   S
-  NITROFURANTOIN              32   S
-  PIPERACILLIN/TAZO          <=4   S
-  TOBRAMYCIN                   8   I
-  TRIMETHOPRIM/SULFA        =>16   R
-  ESBL CONFIRMATION          POS
-
-===== PRV-00019  layout: standard  tags: none
-MICROBIOLOGY REPORT
-Accession: M25-56941    Status: FINAL
-Specimen: BLOOD CULTURE    Test: BLOOD CULTURE, ROUTINE
-Collected: 05/20/2025 12:05    Reported: 05/21/2025 17:05
-
-CULTURE:
-  NO GROWTH.
-
-===== PRV-00020  layout: comma  tags: abbreviation
-MICROBIOLOGY RESULT  ACC M25-11854  STATUS F
-SPEC BLOOD CULTURE  ORDER BLOOD CULTURE, ROUTINE  COLL 2025-06-14 18:58  RPT 2025-06-17 00:58
-
-CX:
-  Positive in 1 of 1 sets. Time to positivity 14 hours.
-  #1 BETA STREPTOCOCCUS GROUP G
-
-CRIT: POS BC CALLED RN S. NGUYEN 5 WEST 0358 RB
-
-===== PRV-00021  layout: standard  tags: none
-MICROBIOLOGY REPORT
-Accession: M25-65584    Status: FINAL
-Specimen: BLOOD CULTURE    Test: BLOOD CULTURE, ROUTINE
-Collected: 07/08/2025 21:07    Reported: 07/11/2025 09:07
-
-CULTURE:
-  NO GROWTH.
-
-===== PRV-00022  layout: compact  tags: abbreviation
-MICRO CULTURE RESULT | Acc# M2595250 | Report status: Final
+===== PRV-00015  layout: compact  tags: abbreviation
+MICRO CULTURE RESULT | Acc# M2511191 | Report status: Final
 Source: Blood Culture | Procedure: Blood culture, routine
-Coll 08/17/25 1722  Rptd 08/20/25 1122
+Coll 11/15/25 0207  Rptd 11/20/25 0415
 
 Culture result:
   NO GROWTH.
 
-===== PRV-00023  layout: standard  tags: none
+===== PRV-00016  layout: reference_lab  tags: none
+REFERENCE LABORATORY REPORT - MICROBIOLOGY
+Performed at: Regional Reference Laboratory
+Patient specimen ID: M25-58365
+Specimen source: BLOOD CULTURE
+Test ordered: BLOOD CULTURE, ROUTINE
+Date collected: January 11, 2025    Date reported: January 12, 2025
+Result status: PRELIMINARY
+
+CULTURE FINDINGS
+  NO GROWTH TO DATE. Culture will be held for 5 days.
+
+===== PRV-00017  layout: reference_lab  tags: none
+REFERENCE LABORATORY REPORT - MICROBIOLOGY
+Performed at: Regional Reference Laboratory
+Patient specimen ID: M25-49665
+Specimen source: BLOOD CULTURE
+Test ordered: BLOOD CULTURE, ROUTINE
+Date collected: March 06, 2025    Date reported: March 08, 2025
+Result status: PRELIMINARY
+
+CULTURE FINDINGS
+  NO GROWTH TO DATE. Culture will be held for 5 days.
+
+===== PRV-00018  layout: standard  tags: abbreviation
 MICROBIOLOGY REPORT
-Accession: M25-96008    Status: FINAL
+Accession: M25-78718    Status: FINAL
 Specimen: BLOOD CULTURE    Test: BLOOD CULTURE, ROUTINE
-Collected: 12/20/2025 14:45    Reported: 12/22/2025 12:45
+Collected: 10/02/2025 23:31    Reported: 10/08/2025 00:40
 
 CULTURE:
   NO GROWTH.
 
-===== PRV-00024  layout: standard  tags: none
+===== PRV-00019  layout: standard  tags: abbreviation
 MICROBIOLOGY REPORT
-Accession: M25-65097    Status: FINAL
-Specimen: PLEURAL FLUID    Test: FLUID CULTURE
-Collected: 11/17/2025 15:10    Reported: 11/19/2025 04:10
+Accession: M25-39245    Status: PRELIMINARY
+Specimen: EAR    Test: RESPIRATORY CULTURE
+Collected: 01/28/2025 04:19    Reported: 01/29/2025 03:33
 
 GRAM STAIN:
-  2+ (1-5 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. NO MICROORGANISMS SEEN. This is a concentrated smear made by cytospin method, please refer to hematology for a quantitative white blood cell count.
+  >25 PMNs and <10 epithelial cells/100X field. 2+ (1-5 per 1000X FIELD): GRAM POSITIVE COCCI. IN PAIRS AND CLUSTERS.
+
+CULTURE:
+  1. MODERATE GROWTH STENOTROPHOMONAS MALTOPHILIA.
+
+===== PRV-00020  layout: compact  tags: none
+MICRO CULTURE RESULT | Acc# M2538177 | Report status: Final
+Source: Blood Culture | Procedure: Blood culture, routine
+Coll 11/30/25 2146  Rptd 12/05/25 2317
+
+Culture result:
+  NO GROWTH.
+
+===== PRV-00021  layout: compact  tags: abbreviation, id_pending
+MICRO CULTURE RESULT | Acc# M2569088 | Report status: Prelim
+Source: Swab | Procedure: Wound culture
+Coll 06/14/25 1858  Rptd 06/15/25 1226
+
+Culture result:
+  BUDDING YEAST - HEAVY GROWTH
+    ID/AST to follow.
+
+===== PRV-00022  layout: standard  tags: none
+MICROBIOLOGY REPORT
+Accession: M25-69424    Status: FINAL
+Specimen: BLOOD CULTURE    Test: BLOOD CULTURE, ROUTINE
+Collected: 07/08/2025 21:07    Reported: 07/13/2025 22:06
 
 CULTURE:
   NO GROWTH.
 
-===== PRV-00025  layout: comma  tags: abbreviation, negation
-MICROBIOLOGY RESULT  ACC M25-94334  STATUS F
-SPEC MRSA SCREEN  ORDER MRSA SCREEN  COLL 2025-07-18 01:46  RPT 2025-07-20 18:46
+===== PRV-00023  layout: compact  tags: abbreviation
+MICRO CULTURE RESULT | Acc# M2547485 | Report status: Final
+Source: Blood Culture | Procedure: Blood culture, routine
+Coll 08/17/25 1722  Rptd 08/22/25 1741
 
-CX:
-  No MRSA isolated.
+Culture result:
+  NO GROWTH.
+
+===== PRV-00024  layout: compact  tags: none
+MICRO CULTURE RESULT | Acc# M2517715 | Report status: Final
+Source: Urine | Procedure: Urine culture
+Coll 10/25/25 1608  Rptd 10/28/25 1545
+
+Culture result:
+  NO GROWTH.
+
+===== PRV-00025  layout: compact  tags: none
+MICRO CULTURE RESULT | Acc# M2596617 | Report status: Final
+Source: Blood Culture | Procedure: Blood culture, routine
+Coll 12/26/25 2359  Rptd 01/01/26 0024
+
+Culture result:
+  NO GROWTH.
 

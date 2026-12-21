@@ -104,6 +104,7 @@ ESBL_ORGS = {"ESCHERICHIA COLI", "KLEBSIELLA PNEUMONIAE", "KLEBSIELLA OXYTOCA", 
 ESBL_RATE_IF_CEPH_R = 0.7   # the rest are 3rd-gen cephalosporin R without ESBL (e.g. AmpC)
 CRE_RATE = 0.04             # authored: the demo has no carbapenem-resistant Enterobacterales
 CARBAPENEMS = ("MEROPENEM", "IMIPENEM", "ERTAPENEM")
+CEPHALOSPORINS = ("CEFAZOLIN", "CEFUROXIME", "CEFTRIAXONE", "CEFOTAXIME", "CEFTAZIDIME", "CEFEPIME")
 STATED_COMMENT_RATE = 0.5   # share of MRSA, VRE and CRE isolates whose report names the marker
 
 MARKER_COMMENTS = {
@@ -198,6 +199,23 @@ class Report:
         return "".join(self.parts)
 
 
+def classify_no_isolate(phrase):
+    """Label for a culture with no reported isolate, set by what the phrase says
+    (the demo mixes these phrases in one pool). Returns (growth, contamination_flag)."""
+    p = phrase.upper()
+    if "CANCELLED" in p or "NOT PERFORMED" in p:
+        return "Not performed", False
+    if "CONTAMINATION" in p:
+        return "Contaminated", True
+    if ">=3" in p.replace(" ", ""):
+        return "Mixed flora", False
+    if "COMMENSAL RESPIRATORY FLORA" in p and "ABSENT" not in p:
+        return "Normal flora only", False
+    if "<10,000" in p.replace(" ", "") or "NO SIGNIFICANT GROWTH" in p:
+        return "Below threshold", False
+    return "No growth", False
+
+
 def is_rejection(phrase):
     return "upper respiratory secretions" in phrase
 
@@ -256,8 +274,8 @@ def mic_for(rng, profile, org, drug, interp):
     if not mics:  # borrow from any organism with that drug and interpretation
         pool = [m for o in profile["antibiogram"].values() for x, s in o.items() if x == drug
                 for m in s.get("mic", {}).get(interp, [])]
-        mics = pool or ["-"]
-    return rng.choice(mics)
+        mics = pool
+    return rng.choice(mics) if mics else None
 
 
 # --------------------------------------------------------------- generation
@@ -288,12 +306,17 @@ def antibiogram(rng, profile, org, rtype):
     if not drugs:
         return [], {}
     panel = {d: sample_sir(rng, profile, org, d) for d in drugs}
+    panel = {d: v for d, v in panel.items() if v[1] is not None}  # no MIC ever observed: leave the drug out
     markers = {}
 
     def force_r(*names):
         for d in names:
             if d in panel:
-                panel[d] = ("R", mic_for(rng, profile, org, d, "R"))
+                mic = mic_for(rng, profile, org, d, "R")
+                if mic is None:
+                    panel.pop(d)
+                else:
+                    panel[d] = ("R", mic)
 
     def stated_or_inferred():
         return "comment" if rng.random() < STATED_COMMENT_RATE else "row"
@@ -304,7 +327,9 @@ def antibiogram(rng, profile, org, rtype):
     if org in ENTEROCOCCI and panel.get("VANCOMYCIN", ("S",))[0] == "R":
         markers["VRE"] = stated_or_inferred()
     if org in ESBL_ORGS and panel.get("CEFTRIAXONE", ("S",))[0] == "R" and rng.random() < ESBL_RATE_IF_CEPH_R:
-        force_r("CEFTRIAXONE", "CEFAZOLIN", "CEFTAZIDIME", "AMPICILLIN")
+        # ESBL producers are reported resistant to all penicillins and cephalosporins,
+        # which is what the ESBL comments say.
+        force_r("AMPICILLIN", *CEPHALOSPORINS)
         markers["ESBL"] = rng.choice(["comment", "confirmation"])
     if org in ENTEROBACTERALES:
         if rng.random() < CRE_RATE:
@@ -313,6 +338,28 @@ def antibiogram(rng, profile, org, rtype):
             markers["CRE"] = stated_or_inferred()
     rows = [{"antibiotic": d, "mic": m, "interpretation": i} for d, (i, m) in sorted(panel.items())]
     return rows, markers
+
+
+def report_delay(rng, rtype, status, positive, ttp_hours):
+    """Time from collection to this report.
+
+    Blood: a final negative is reported at 5 days; a positive is reported after it
+    flags (preliminary 1.5-3 hours after it flags, after the call, final 1-3 days later with ID and
+    susceptibilities). Other cultures: preliminary at ~1 day, final at 1-3 days
+    (tissue and sterile fluids up to 4 days).
+    """
+    m = rng.randint(0, 59)
+    if rtype == "blood":
+        if not positive:
+            return timedelta(days=5, minutes=rng.randint(0, 180)) if status != "Preliminary" \
+                else timedelta(hours=rng.randint(20, 48), minutes=m)
+        if status == "Preliminary":
+            return timedelta(hours=ttp_hours, minutes=rng.randint(95, 180))  # after the call
+        return timedelta(hours=ttp_hours + rng.randint(24, 72), minutes=m)
+    if status == "Preliminary":
+        return timedelta(hours=rng.randint(16, 30), minutes=m)
+    longest = 96 if rtype in ("tissue", "fluid") else 72
+    return timedelta(hours=rng.randint(20, longest), minutes=m)
 
 
 def write_header(r, layout, status_text, spec, test, acc, collected, reported, ev):
@@ -487,7 +534,9 @@ def generate_one(rng, profile, idx, start_date, mode="dev"):
     r = Report(L["wrap"])
 
     collected = start_date + timedelta(minutes=rng.randint(0, 365 * 24 * 60))
-    reported = collected + timedelta(hours=rng.randint(20, 72))
+    # Times to positivity and report times (authored; minutes vary).
+    ttp_hours = rng.randint(9, 40)
+    reported = collected + report_delay(rng, rtype, status, positive and not rejected, ttp_hours)
     test = {"urine": "URINE CULTURE", "blood": "BLOOD CULTURE, ROUTINE", "respiratory": "RESPIRATORY CULTURE",
             "wound": "WOUND CULTURE", "tissue": "TISSUE CULTURE", "fluid": "FLUID CULTURE",
             "mrsa_screen": "MRSA SCREEN"}[rtype]
@@ -531,19 +580,18 @@ def generate_one(rng, profile, idx, start_date, mode="dev"):
             phrase = PRELIM_NEG["blood" if rtype == "blood" else "default"]
         elif rtype == "urine" and rng.random() < 0.35:
             phrase = wchoice(rng, rp["positive_comments"])  # contamination comments
-            labels["contamination_flag"] = True
-            tags.append("contamination")
         else:
             phrase = wchoice(rng, rp["negative_comments"]) if rp["negative_comments"] else "NO GROWTH."
         ev["growth"] = r.add_text(phrase)
         r.line()
+        labels["growth"], labels["contamination_flag"] = classify_no_isolate(phrase)
         if labels["contamination_flag"]:
-            labels["growth"] = "Contaminated"
             ev["contamination_flag"] = ev["growth"]
-        elif "Commensal Respiratory Flora" in phrase and "Absent" not in phrase:
-            labels["growth"] = "Normal flora only"
-        else:
-            labels["growth"] = "No growth"
+            tags.append("contamination")
+        if labels["growth"] == "Not performed":
+            tags.append("cancelled")
+        if labels["growth"] in ("Mixed flora", "Below threshold"):
+            tags.append(labels["growth"].lower().replace(" ", "_"))
         return finish(r, labels, tags)
 
     # Positive culture
@@ -555,7 +603,7 @@ def generate_one(rng, profile, idx, start_date, mode="dev"):
                          and len(orgs) == 1 and not pending and rng.random() < 0.7)
     if rtype == "blood":
         sets = "1 of 2" if blood_contaminant else rng.choice(["1 of 2", "2 of 2", "2 of 2", "1 of 1"])
-        r.add_text(f"Positive in {sets} sets. Time to positivity {rng.randint(9, 40)} hours.")
+        r.add_text(f"Positive in {sets} sets. Time to positivity {ttp_hours} hours.")
         r.line()
 
     susc_blocks = []
@@ -641,7 +689,8 @@ def generate_one(rng, profile, idx, start_date, mode="dev"):
     # Critical call for positive blood cultures
     if rtype == "blood":
         who, unit = rng.choice(CALLERS), rng.choice(UNITS)
-        t = (collected + timedelta(hours=rng.randint(9, 40))).strftime("%H:%M")
+        # Called within 15-90 minutes of the bottle flagging positive.
+        t = (collected + timedelta(hours=ttp_hours, minutes=rng.randint(15, 90))).strftime("%H:%M")
         read_back = rng.random() < 0.9
         r.line()
         ev["critical_call"] = r.add_text(critical_call_text(layout, who, unit, t, read_back), indent="")

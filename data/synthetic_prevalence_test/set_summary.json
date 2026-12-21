@@ -3,38 +3,41 @@
   "seed": 4242,
   "n_reports": 1000,
   "type_mix": {
-    "blood": 0.511,
-    "fluid": 0.049,
-    "mrsa_screen": 0.094,
-    "respiratory": 0.063,
-    "tissue": 0.006,
-    "urine": 0.24,
-    "wound": 0.037
+    "blood": 0.476,
+    "fluid": 0.051,
+    "mrsa_screen": 0.105,
+    "respiratory": 0.074,
+    "tissue": 0.014,
+    "urine": 0.239,
+    "wound": 0.041
   },
-  "positivity_overall": 0.171,
+  "positivity_overall": 0.163,
   "positivity_by_type": {
-    "blood": 0.059,
-    "fluid": 0.143,
-    "mrsa_screen": 0.021,
-    "respiratory": 0.492,
-    "tissue": 0.833,
-    "urine": 0.304,
-    "wound": 0.622
+    "blood": 0.044,
+    "fluid": 0.176,
+    "mrsa_screen": 0.019,
+    "respiratory": 0.446,
+    "tissue": 0.857,
+    "urine": 0.243,
+    "wound": 0.683
   },
   "layouts": {
-    "standard": 240,
-    "compact": 287,
-    "comma": 238,
-    "reference_lab": 235
+    "standard": 241,
+    "compact": 258,
+    "comma": 252,
+    "reference_lab": 249
   },
   "tags": {
-    "contamination": 52,
-    "abbreviation": 346,
-    "negation": 92,
-    "inferred_marker": 13,
-    "ceph_r_without_esbl": 4,
-    "id_pending": 20,
-    "corrected": 18,
+    "contamination": 72,
+    "abbreviation": 349,
+    "id_pending": 22,
+    "negation": 103,
+    "below_threshold": 28,
+    "ceph_r_without_esbl": 5,
+    "cancelled": 14,
+    "mixed_flora": 4,
+    "corrected": 19,
+    "inferred_marker": 5,
     "rejected_specimen": 2
   }
 }
