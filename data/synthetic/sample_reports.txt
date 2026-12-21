@@ -1,0 +1,297 @@
+===== SYN-00001  layout: comma  tags: abbreviation, id_pending
+MICROBIOLOGY RESULT  ACC M25-40495  STATUS P
+SPEC Mini-BAL  ORDER RESPIRATORY CULTURE  COLL 2025-03-10 05:26  RPT 2025-03-11 14:26
+
+SMEAR:
+  1+ (<1 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. NO MICROORGANISMS
+  SEEN.
+
+CX:
+  #1 BUDDING YEAST, RARE GROWTH
+    ID TO FOLLOW.
+  MODERATE GROWTH Commensal Respiratory Flora.
+
+===== SYN-00002  layout: comma  tags: none
+MICROBIOLOGY RESULT  ACC M25-22156  STATUS F
+SPEC BLOOD CULTURE  ORDER BLOOD CULTURE, ROUTINE  COLL 2025-09-03 02:24  RPT 2025-09-04 04:24
+
+CX:
+  Positive in 1 of 1 sets. Time to positivity 15 hours.
+  #1 LACTOBACILLUS SPECIES
+
+AST #1 LACTOBACILLUS SPECIES:
+  AMPICILLIN S(2), GENTAMICIN S(2), PENICILLIN G S(0.5)
+
+CRIT: POS BC CALLED RN S. NGUYEN 5 WEST 0524 RB
+
+===== SYN-00003  layout: compact  tags: none
+MICRO CULTURE RESULT | Acc# M2559823 | Report status: Prelim
+Source: Sputum | Procedure: Respiratory culture
+Coll 06/19/25 1218  Rptd 06/20/25 1418
+
+Gram stain:
+  NO POLYMORPHONUCLEAR LEUKOCYTES SEEN. NO MICROORGANISMS SEEN.
+
+Culture result:
+  NO GROWTH TO DATE at 24 hours. Culture continuing.
+
+===== SYN-00004  layout: comma  tags: abbreviation, contamination
+MICROBIOLOGY RESULT  ACC M25-93227  STATUS F
+SPEC URINE  ORDER URINE CULTURE  COLL 2025-02-21 23:50  RPT 2025-02-24 09:50
+
+CX:
+  MIXED BACTERIAL FLORA ( >= 3 COLONY TYPES), CONSISTENT WITH SKIN AND/OR
+  GENITAL CONTAMINATION.
+
+===== SYN-00005  layout: compact  tags: id_pending
+MICRO CULTURE RESULT | Acc# M2545093 | Report status: Prelim
+Source: Urine | Procedure: Urine culture
+Coll 08/18/25 1656  Rptd 08/20/25 1356
+
+Culture result:
+  GRAM NEGATIVE ROD(S) - >100,000 CFU/mL
+    ID/AST to follow.
+
+===== SYN-00006  layout: compact  tags: none
+MICRO CULTURE RESULT | Acc# M2542325 | Report status: Final
+Source: Sputum | Procedure: Respiratory culture
+Coll 07/12/25 2106  Rptd 07/14/25 0106
+
+Culture result:
+  10,000-100,000 ORGANISMS/ML. Commensal Respiratory Flora.
+
+===== SYN-00007  layout: reference_lab  tags: none
+REFERENCE LABORATORY REPORT - MICROBIOLOGY
+Performed at: Regional Reference Laboratory
+Patient specimen ID: M25-74686
+Specimen source: BLOOD CULTURE
+Test ordered: BLOOD CULTURE, ROUTINE
+Date collected: April 11, 2025    Date reported: April 13, 2025
+Result status: FINAL
+
+CULTURE FINDINGS
+  NO GROWTH.
+
+===== SYN-00008  layout: compact  tags: none
+MICRO CULTURE RESULT | Acc# M2525014 | Report status: Final
+Source: Urine | Procedure: Urine culture
+Coll 01/09/25 0838  Rptd 01/11/25 2338
+
+Culture result:
+  YEAST - 10,000-100,000 ORGANISMS/ML.
+
+===== SYN-00009  layout: comma  tags: abbreviation, contamination
+MICROBIOLOGY RESULT  ACC M25-33416  STATUS F
+SPEC BLOOD CULTURE  ORDER BLOOD CULTURE, ROUTINE  COLL 2025-12-31 12:22  RPT 2026-01-03 08:22
+
+CX:
+  Positive in 1 of 2 sets. Time to positivity 15 hours.
+  #1 STAPHYLOCOCCUS, COAGULASE NEGATIVE
+    Coagulase-negative staphylococci isolated from 1 of 2 sets. Possible skin
+    contaminant; clinical correlation required.
+
+CRIT: POS BC CALLED DR. K. PATEL CCU 0922 RB
+
+===== SYN-00010  layout: standard  tags: none
+MICROBIOLOGY REPORT
+Accession: M25-20322    Status: FINAL
+Specimen: CATHETER TIP-IV    Test: WOUND CULTURE
+Collected: 06/25/2025 09:32    Reported: 06/27/2025 17:32
+
+CULTURE:
+  1. RARE GROWTH STAPH AUREUS COAG +.
+  This culture contains mixed bacterial types (>=3) so an abbreviated workup is performed. Any growth of P.aeruginosa, S.aureus and beta hemolytic streptococci will be reported. IF THESE BACTERIA ARE NOT REPORTED, THEY ARE NOT PRESENT in this culture.
+
+SUSCEPTIBILITY (MIC, mcg/mL): ISOLATE #1 STAPH AUREUS COAG +
+  CLINDAMYCIN             <=0.25   S
+  ERYTHROMYCIN            <=0.25   S
+  GENTAMICIN               <=0.5   S
+  LEVOFLOXACIN               0.5   S
+  OXACILLIN                  =>4   R
+  RIFAMPIN                  =>32   R
+  TETRACYCLINE               <=1   S
+  TRIMETHOPRIM/SULFA       <=0.5   S
+  VANCOMYCIN               <=0.5   S
+  COMMENT: METHICILLIN RESISTANT STAPH AUREUS (MRSA).
+
+===== SYN-00011  layout: standard  tags: abbreviation
+MICROBIOLOGY REPORT
+Accession: M25-71993    Status: FINAL
+Specimen: SPUTUM    Test: RESPIRATORY CULTURE
+Collected: 12/11/2025 04:31    Reported: 12/12/2025 15:31
+
+CULTURE:
+  1. HEAVY GROWTH P. AERUGINOSA.
+  2. SPARSE GROWTH YEAST.
+  Commensal Respiratory Flora Absent.
+
+SUSCEPTIBILITY (MIC, mcg/mL): ISOLATE #1 P. AERUGINOSA
+  AMIKACIN                   <=2   S
+  CEFEPIME                     4   S
+  CEFTAZIDIME                  2   S
+  CIPROFLOXACIN                1   S
+  GENTAMICIN                 <=1   S
+  MEROPENEM                  0.5   S
+  PIPERACILLIN/TAZO           16   S
+  TOBRAMYCIN                 <=1   S
+
+===== SYN-00012  layout: standard  tags: abbreviation, negation
+MICROBIOLOGY REPORT
+Accession: M25-40982    Status: FINAL
+Specimen: MRSA SCREEN    Test: MRSA SCREEN
+Collected: 03/09/2025 21:53    Reported: 03/12/2025 17:53
+
+CULTURE:
+  No MRSA isolated.
+
+===== SYN-00013  layout: compact  tags: none
+MICRO CULTURE RESULT | Acc# M2544760 | Report status: Prelim
+Source: Urine | Procedure: Urine culture
+Coll 01/02/25 1340  Rptd 01/04/25 0940
+
+Culture result:
+  NO GROWTH TO DATE at 24 hours. Culture continuing.
+
+===== SYN-00014  layout: comma  tags: negation
+MICROBIOLOGY RESULT  ACC M25-34890  STATUS F
+SPEC MRSA SCREEN  ORDER MRSA SCREEN  COLL 2025-12-21 09:11  RPT 2025-12-22 14:11
+
+CX:
+  No MRSA isolated.
+
+===== SYN-00015  layout: standard  tags: contamination
+MICROBIOLOGY REPORT
+Accession: M25-76562    Status: FINAL
+Specimen: URINE    Test: URINE CULTURE
+Collected: 04/25/2025 15:20    Reported: 04/26/2025 14:20
+
+CULTURE:
+  Culture workup discontinued. Further incubation showed contamination with mixed skin/genital flora. Clinical significance of isolate(s) uncertain. Interpret with caution.
+
+===== SYN-00016  layout: compact  tags: none
+MICRO CULTURE RESULT | Acc# M2596163 | Report status: Prelim
+Source: Bronchoalveolar Lavage | Procedure: Respiratory culture
+Coll 03/01/25 1645  Rptd 03/03/25 1445
+
+Gram stain:
+  1+ (<1 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. NO MICROORGANISMS SEEN.
+
+Culture result:
+  NO GROWTH TO DATE at 24 hours. Culture continuing.
+
+===== SYN-00017  layout: comma  tags: abbreviation, id_pending
+MICROBIOLOGY RESULT  ACC M25-80468  STATUS P
+SPEC BRONCHIAL WASHINGS  ORDER RESPIRATORY CULTURE  COLL 2025-03-14 19:17  RPT 2025-03-15 19:17
+
+SMEAR:
+  >25 PMNs and <10 epithelial cells/100X field. 4+ (>10 per 1000X FIELD): GRAM
+  NEGATIVE ROD(S).
+
+CX:
+  #1 BUDDING YEAST, SPARSE GROWTH
+    ID TO FOLLOW.
+  #2 GRAM NEGATIVE ROD(S), HEAVY GROWTH
+    ID TO FOLLOW.
+
+===== SYN-00018  layout: compact  tags: none
+MICRO CULTURE RESULT | Acc# M2544664 | Report status: Final
+Source: Tissue | Procedure: Tissue culture
+Coll 03/17/25 1018  Rptd 03/18/25 1418
+
+Culture result:
+  BETA STREPTOCOCCUS GROUP G - RARE GROWTH
+  STREPTOCOCCUS ANGINOSUS - RARE GROWTH
+  ACINETOBACTER BAUMANNII COMPLEX - HEAVY GROWTH
+  This culture contains mixed bacterial types (>=3) so an abbreviated workup is performed. Any
+  growth of P.aeruginosa, S.aureus and beta hemolytic streptococci will be reported. IF THESE
+  BACTERIA ARE NOT REPORTED, THEY ARE NOT PRESENT in this culture.
+
+Sensitivities (STREPTOCOCCUS ANGINOSUS):
+  Ceftriaxone: S (MIC 0.5)
+  Clindamycin: R (MIC =>8)
+  Erythromycin: R (MIC =>8)
+  Penicillin G: S (MIC 0.12)
+  Vancomycin: S (MIC 1)
+
+Sensitivities (ACINETOBACTER BAUMANNII COMPLEX):
+  Ampicillin/Sulbactam: S (MIC 4)
+  Cefepime: R (MIC =>64)
+  Ceftazidime: R (MIC =>64)
+  Ciprofloxacin: R (MIC =>4)
+  Gentamicin: S (MIC <=1)
+  Levofloxacin: R (MIC =>8)
+  Meropenem: S (MIC 0.5)
+  Piperacillin/Tazo: R (MIC =>128)
+  Tobramycin: S (MIC <=1)
+  Trimethoprim/Sulfa: R (MIC =>16)
+
+===== SYN-00019  layout: standard  tags: none
+MICROBIOLOGY REPORT
+Accession: M25-83385    Status: FINAL
+Specimen: BLOOD CULTURE    Test: BLOOD CULTURE, ROUTINE
+Collected: 03/16/2025 20:26    Reported: 03/18/2025 14:26
+
+CULTURE:
+  NO GROWTH.
+
+===== SYN-00020  layout: compact  tags: none
+MICRO CULTURE RESULT | Acc# M2513248 | Report status: Prelim
+Source: Blood Culture | Procedure: Blood culture, routine
+Coll 05/09/25 2212  Rptd 05/11/25 2012
+
+Culture result:
+  NO GROWTH TO DATE. Culture will be held for 5 days.
+
+===== SYN-00021  layout: reference_lab  tags: none
+REFERENCE LABORATORY REPORT - MICROBIOLOGY
+Performed at: Regional Reference Laboratory
+Patient specimen ID: M25-24168
+Specimen source: URINE
+Test ordered: URINE CULTURE
+Date collected: July 14, 2025    Date reported: July 15, 2025
+Result status: FINAL
+
+CULTURE FINDINGS
+  NO GROWTH.
+
+===== SYN-00022  layout: reference_lab  tags: abbreviation
+REFERENCE LABORATORY REPORT - MICROBIOLOGY
+Performed at: Regional Reference Laboratory
+Patient specimen ID: M25-46585
+Specimen source: BLOOD CULTURE
+Test ordered: BLOOD CULTURE, ROUTINE
+Date collected: July 22, 2025    Date reported: July 23, 2025
+Result status: FINAL
+
+CULTURE FINDINGS
+  Positive in 2 of 2 sets. Time to positivity 34 hours.
+  Organism 1: MICROCOCCUS/STOMATOCOCCUS SPECIES
+
+Critical result notification: spoke with RN T. HANSEN (4 NORTH)
+at 02:56. Read-back not documented.
+
+===== SYN-00023  layout: compact  tags: none
+MICRO CULTURE RESULT | Acc# M2551114 | Report status: Prelim
+Source: Urine | Procedure: Urine culture
+Coll 11/13/25 1033  Rptd 11/15/25 0433
+
+Culture result:
+  NO GROWTH TO DATE at 24 hours. Culture continuing.
+
+===== SYN-00024  layout: standard  tags: none
+MICROBIOLOGY REPORT
+Accession: M25-78146    Status: FINAL
+Specimen: BLOOD CULTURE    Test: BLOOD CULTURE, ROUTINE
+Collected: 11/14/2025 12:39    Reported: 11/15/2025 08:39
+
+CULTURE:
+  NO GROWTH.
+
+===== SYN-00025  layout: compact  tags: none
+MICRO CULTURE RESULT | Acc# M2551145 | Report status: Final
+Source: Blood Culture | Procedure: Blood culture, routine
+Coll 08/29/25 1039  Rptd 08/31/25 2139
+
+Culture result:
+  NO GROWTH.
+

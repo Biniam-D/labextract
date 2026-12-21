@@ -1,0 +1,2792 @@
+{
+  "source": "MIMIC-IV Clinical Database Demo, hosp/microbiologyevents",
+  "report_types": {
+    "blood": {
+      "n_specimens": 491,
+      "positive_rate": 0.047,
+      "spec_type_desc": {
+        "BLOOD CULTURE": 491
+      },
+      "organisms": {
+        "ESCHERICHIA COLI": 5,
+        "VIRIDANS STREPTOCOCCI": 5,
+        "STAPHYLOCOCCUS, COAGULASE NEGATIVE": 3,
+        "STREPTOCOCCUS ANGINOSUS (MILLERI) GROUP": 3,
+        "KLEBSIELLA PNEUMONIAE": 2,
+        "ANAEROBIC GRAM POSITIVE COCCUS(I)": 1,
+        "BETA STREPTOCOCCUS GROUP G": 1,
+        "LACTOBACILLUS SPECIES": 1,
+        "GEMELLA SPECIES": 1,
+        "MICROCOCCUS/STOMATOCOCCUS SPECIES": 1,
+        "FUSOBACTERIUM SPECIES": 1,
+        "STAPH AUREUS COAG +": 1,
+        "ANAEROBIC GRAM POSITIVE ROD(S)": 1
+      },
+      "isolates_per_positive": {
+        "1": 21,
+        "2": 1,
+        "3": 1
+      },
+      "negative_comments": {
+        "NO GROWTH.": 459
+      },
+      "positive_comments": {}
+    },
+    "fluid": {
+      "n_specimens": 51,
+      "positive_rate": 0.137,
+      "spec_type_desc": {
+        "PLEURAL FLUID": 11,
+        "PERITONEAL FLUID": 24,
+        "ABSCESS": 2,
+        "CSF;SPINAL FLUID": 7,
+        "FLUID,OTHER": 5,
+        "JOINT FLUID": 2
+      },
+      "organisms": {
+        "STREPTOCOCCUS ANGINOSUS (MILLERI) GROUP": 2,
+        "STAPH AUREUS COAG +": 2,
+        "CANDIDA ALBICANS, PRESUMPTIVE IDENTIFICATION": 1,
+        "STAPHYLOCOCCUS, COAGULASE NEGATIVE": 1,
+        "CANDIDA ALBICANS": 1,
+        "GRAM POSITIVE BACTERIA": 1
+      },
+      "isolates_per_positive": {
+        "1": 6,
+        "2": 1
+      },
+      "negative_comments": {
+        "NO GROWTH.": 40,
+        "This culture contains mixed bacterial types (>=3) so an abbreviated workup is performed. Any growth of P.aeruginosa, S.aureus and beta hemolytic streptococci will be reported. IF THESE BACTERIA ARE NOT REPORTED, THEY ARE NOT PRESENT in this culture.": 4
+      },
+      "positive_comments": {
+        "This culture contains mixed bacterial types (>=3) so an abbreviated workup is performed. Any growth of P.aeruginosa, S.aureus and beta hemolytic streptococci will be reported. IF THESE BACTERIA ARE NOT REPORTED, THEY ARE NOT PRESENT in this culture. Work-up of organism(s) listed discontinued (excepted screened organisms) due to the presence of mixed bacterial flora detected after further incubation.": 1
+      }
+    },
+    "mrsa_screen": {
+      "n_specimens": 102,
+      "positive_rate": 0.029,
+      "spec_type_desc": {
+        "MRSA SCREEN": 102
+      },
+      "organisms": {
+        "STAPH AUREUS COAG +": 3
+      },
+      "isolates_per_positive": {
+        "1": 3
+      },
+      "negative_comments": {
+        "No MRSA isolated.": 98
+      },
+      "positive_comments": {}
+    },
+    "respiratory": {
+      "n_specimens": 81,
+      "positive_rate": 0.531,
+      "spec_type_desc": {
+        "SPUTUM": 49,
+        "BRONCHIAL WASHINGS": 7,
+        "EAR": 2,
+        "Mini-BAL": 5,
+        "BRONCHOALVEOLAR LAVAGE": 15,
+        "BRONCHIAL BRUSH": 1,
+        "SWAB": 2
+      },
+      "organisms": {
+        "YEAST": 21,
+        "STAPH AUREUS COAG +": 14,
+        "STENOTROPHOMONAS MALTOPHILIA": 6,
+        "KLEBSIELLA PNEUMONIAE": 4,
+        "ESCHERICHIA COLI": 4,
+        "PSEUDOMONAS AERUGINOSA": 2,
+        "STREPTOCOCCUS PNEUMONIAE": 2,
+        "ACINETOBACTER BAUMANNII": 1,
+        "PROTEUS MIRABILIS": 1,
+        "ACINETOBACTER BAUMANNII COMPLEX": 1,
+        "MORAXELLA CATARRHALIS": 1,
+        "GRAM NEGATIVE ROD #3": 1,
+        "STAPHYLOCOCCUS, COAGULASE NEGATIVE": 1
+      },
+      "isolates_per_positive": {
+        "1": 28,
+        "2": 12,
+        "3": 3
+      },
+      "negative_comments": {
+        "TEST CANCELLED, PATIENT CREDITED.": 12,
+        "NO GROWTH, <1000 CFU/ml.": 7,
+        "SPARSE GROWTH Commensal Respiratory Flora.": 5,
+        "10,000-100,000 ORGANISMS/ML. Commensal Respiratory Flora.": 4,
+        "HEAVY GROWTH Commensal Respiratory Flora.": 2,
+        "NO GROWTH.": 2,
+        "~1000/ML Commensal Respiratory Flora.": 1,
+        ">100,000 CFU/mL Commensal Respiratory Flora.": 1,
+        "RARE GROWTH Commensal Respiratory Flora.": 1,
+        "10,000-100,000 CFU/mL Commensal Respiratory Flora.": 1,
+        "MODERATE GROWTH Commensal Respiratory Flora.": 1
+      },
+      "positive_comments": {
+        "Commensal Respiratory Flora Absent.": 16,
+        "SPARSE GROWTH Commensal Respiratory Flora.": 6,
+        "MODERATE GROWTH Commensal Respiratory Flora.": 5,
+        "RARE GROWTH Commensal Respiratory Flora.": 4,
+        "10,000-100,000 ORGANISMS/ML. Commensal Respiratory Flora.": 3,
+        ">100,000 ORGANISMS/ML. Commensal Respiratory Flora.": 2,
+        "HEAVY GROWTH Commensal Respiratory Flora.": 1,
+        "10,000-100,000 CFU/mL Commensal Respiratory Flora.": 1,
+        "Commensal Respiratory Flora Absent. Due to mixed bacterial types ( >= 3 colony types) an abbreviated workup will be performed appropriate to the isolates recovered from this site.": 1
+      }
+    },
+    "tissue": {
+      "n_specimens": 12,
+      "positive_rate": 0.833,
+      "spec_type_desc": {
+        "TISSUE": 12
+      },
+      "organisms": {
+        "STAPH AUREUS COAG +": 4,
+        "PSEUDOMONAS AERUGINOSA": 3,
+        "BETA STREPTOCOCCUS GROUP G": 2,
+        "VIRIDANS STREPTOCOCCI": 2,
+        "CORYNEBACTERIUM SPECIES (DIPHTHEROIDS)": 2,
+        "BETA STREPTOCOCCUS GROUP B": 2,
+        "ENTEROBACTER CLOACAE COMPLEX": 2,
+        "ACINETOBACTER BAUMANNII COMPLEX": 2,
+        "STREPTOCOCCUS ANGINOSUS (MILLERI) GROUP": 1,
+        "LACTOBACILLUS SPECIES": 1,
+        "NON-FERMENTER, NOT PSEUDOMONAS AERUGINOSA": 1,
+        "ENTEROCOCCUS FAECIUM": 1,
+        "STREPTOCOCCUS ANGINOSUS": 1
+      },
+      "isolates_per_positive": {
+        "1": 3,
+        "2": 2,
+        "3": 5
+      },
+      "negative_comments": {
+        "NO GROWTH.": 2
+      },
+      "positive_comments": {
+        "This culture contains mixed bacterial types (>=3) so an abbreviated workup is performed. Any growth of P.aeruginosa, S.aureus and beta hemolytic streptococci will be reported. IF THESE BACTERIA ARE NOT REPORTED, THEY ARE NOT PRESENT in this culture.": 2
+      }
+    },
+    "urine": {
+      "n_specimens": 261,
+      "positive_rate": 0.268,
+      "spec_type_desc": {
+        "URINE": 261
+      },
+      "organisms": {
+        "YEAST": 22,
+        "ESCHERICHIA COLI": 15,
+        "ENTEROCOCCUS SP.": 9,
+        "PSEUDOMONAS AERUGINOSA": 8,
+        "KLEBSIELLA PNEUMONIAE": 6,
+        "GRAM POSITIVE BACTERIA": 3,
+        "CITROBACTER FREUNDII COMPLEX": 2,
+        "PROTEUS VULGARIS GROUP": 1,
+        "CANDIDA ALBICANS": 1,
+        "PRESUMPTIVE GARDNERELLA VAGINALIS": 1,
+        "ENTEROCOCCUS FAECALIS": 1,
+        "PROVIDENCIA STUARTII": 1,
+        "MORGANELLA MORGANII": 1,
+        "STAPHYLOCOCCUS, COAGULASE NEGATIVE": 1,
+        "PROTEUS MIRABILIS": 1,
+        "BETA STREPTOCOCCUS GROUP B": 1,
+        "MICROCOCCUS/STOMATOCOCCUS SPECIES": 1,
+        "KLEBSIELLA OXYTOCA": 1,
+        "SERRATIA MARCESCENS": 1
+      },
+      "isolates_per_positive": {
+        "1": 61,
+        "2": 8,
+        "3": 1
+      },
+      "negative_comments": {
+        "NO GROWTH.": 117,
+        "MIXED BACTERIAL FLORA ( >= 3 COLONY TYPES), CONSISTENT WITH SKIN AND/OR GENITAL CONTAMINATION.": 36,
+        "<10,000 organisms/ml.": 18,
+        "< 10,000 CFU/mL.": 9,
+        "MIXED BACTERIAL FLORA ( >= 3 COLONY TYPES), CONSISTENT WITH FECAL CONTAMINATION.": 9
+      },
+      "positive_comments": {
+        "Culture workup discontinued. Further incubation showed contamination with mixed skin/genital flora. Clinical significance of isolate(s) uncertain. Interpret with caution.": 4,
+        "MIXED BACTERIAL FLORA ( >= 3 COLONY TYPES), CONSISTENT WITH SKIN AND/OR GENITAL CONTAMINATION.": 2,
+        "Culture workup discontinued. Further incubation showed contamination with mixed fecal flora. Clinical significance of isolate(s) uncertain. Interpret with caution.": 1
+      }
+    },
+    "wound": {
+      "n_specimens": 39,
+      "positive_rate": 0.59,
+      "spec_type_desc": {
+        "ABSCESS": 10,
+        "FOREIGN BODY": 1,
+        "CATHETER TIP-IV": 9,
+        "SWAB": 17,
+        "FOOT CULTURE": 2
+      },
+      "organisms": {
+        "STAPH AUREUS COAG +": 5,
+        "CANDIDA ALBICANS, PRESUMPTIVE IDENTIFICATION": 3,
+        "BETA STREPTOCOCCUS GROUP B": 3,
+        "STREPTOCOCCUS ANGINOSUS (MILLERI) GROUP": 3,
+        "CORYNEBACTERIUM SPECIES (DIPHTHEROIDS)": 2,
+        "BETA STREPTOCOCCUS GROUP G": 2,
+        "CITROBACTER FREUNDII COMPLEX": 2,
+        "VIRIDANS STREPTOCOCCI": 2,
+        "STAPHYLOCOCCUS, COAGULASE NEGATIVE": 2,
+        "ENTEROCOCCUS SP.": 2,
+        "ESCHERICHIA COLI": 2,
+        "PSEUDOMONAS AERUGINOSA": 2,
+        "HAEMOPHILUS SPECIES NOT INFLUENZAE": 1,
+        "ABIOTROPHIA/GRANULICATELLA SPECIES": 1,
+        "LACTOBACILLUS SPECIES": 1,
+        "EIKENELLA CORRODENS": 1,
+        "KLEBSIELLA PNEUMONIAE": 1,
+        "BETA STREPTOCOCCUS GROUP A": 1,
+        "ACINETOBACTER BAUMANNII COMPLEX": 1,
+        "GRAM POSITIVE BACTERIA": 1,
+        "PROTEUS MIRABILIS": 1,
+        "YEAST": 1,
+        "STREPTOCOCCUS ANGINOSUS": 1
+      },
+      "isolates_per_positive": {
+        "1": 16,
+        "2": 3,
+        "3": 4
+      },
+      "negative_comments": {
+        "No significant growth.": 9,
+        "This culture contains mixed bacterial types (>=3) so an abbreviated workup is performed. Any growth of P.aeruginosa, S.aureus and beta hemolytic streptococci will be reported. IF THESE BACTERIA ARE NOT REPORTED, THEY ARE NOT PRESENT in this culture.": 3,
+        "NO GROWTH.": 3
+      },
+      "positive_comments": {
+        "This culture contains mixed bacterial types (>=3) so an abbreviated workup is performed. Any growth of P.aeruginosa, S.aureus and beta hemolytic streptococci will be reported. IF THESE BACTERIA ARE NOT REPORTED, THEY ARE NOT PRESENT in this culture.": 2,
+        "This culture contains mixed bacterial types (>=3) so an abbreviated workup is performed. Any growth of P.aeruginosa, S.aureus and beta hemolytic streptococci will be reported. IF THESE BACTERIA ARE NOT REPORTED, THEY ARE NOT PRESENT in this culture. Work-up of organism(s) listed discontinued (excepted screened organisms) due to the presence of mixed bacterial flora detected after further incubation.": 1
+      }
+    }
+  },
+  "antibiogram": {
+    "ACINETOBACTER BAUMANNII": {
+      "AMPICILLIN/SULBACTAM": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=2"
+          ]
+        }
+      },
+      "CEFEPIME": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "8"
+          ]
+        }
+      },
+      "CEFTAZIDIME": {
+        "SIR": {
+          "I": 1
+        },
+        "mic": {
+          "I": [
+            "16"
+          ]
+        }
+      },
+      "CIPROFLOXACIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "0.5"
+          ]
+        }
+      },
+      "GENTAMICIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "LEVOFLOXACIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "0.25"
+          ]
+        }
+      },
+      "MEROPENEM": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "0.5"
+          ]
+        }
+      },
+      "TOBRAMYCIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "TRIMETHOPRIM/SULFA": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      }
+    },
+    "ACINETOBACTER BAUMANNII COMPLEX": {
+      "AMPICILLIN/SULBACTAM": {
+        "SIR": {
+          "S": 2
+        },
+        "mic": {
+          "S": [
+            "4"
+          ]
+        }
+      },
+      "CEFEPIME": {
+        "SIR": {
+          "R": 2
+        },
+        "mic": {
+          "R": [
+            "=>64"
+          ]
+        }
+      },
+      "CEFTAZIDIME": {
+        "SIR": {
+          "R": 2
+        },
+        "mic": {
+          "R": [
+            "=>64"
+          ]
+        }
+      },
+      "CIPROFLOXACIN": {
+        "SIR": {
+          "R": 2
+        },
+        "mic": {
+          "R": [
+            "=>4"
+          ]
+        }
+      },
+      "GENTAMICIN": {
+        "SIR": {
+          "S": 2
+        },
+        "mic": {
+          "S": [
+            "4",
+            "<=1"
+          ]
+        }
+      },
+      "LEVOFLOXACIN": {
+        "SIR": {
+          "R": 2
+        },
+        "mic": {
+          "R": [
+            "=>8"
+          ]
+        }
+      },
+      "MEROPENEM": {
+        "SIR": {
+          "S": 2
+        },
+        "mic": {
+          "S": [
+            "0.5",
+            "1"
+          ]
+        }
+      },
+      "PIPERACILLIN/TAZO": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>128"
+          ]
+        }
+      },
+      "TOBRAMYCIN": {
+        "SIR": {
+          "S": 2
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "TRIMETHOPRIM/SULFA": {
+        "SIR": {
+          "R": 2
+        },
+        "mic": {
+          "R": [
+            "=>16"
+          ]
+        }
+      }
+    },
+    "CITROBACTER FREUNDII COMPLEX": {
+      "AMIKACIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=2"
+          ]
+        }
+      },
+      "CEFEPIME": {
+        "SIR": {
+          "S": 4
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CEFTAZIDIME": {
+        "SIR": {
+          "R": 1,
+          "S": 3
+        },
+        "mic": {
+          "R": [
+            "=>64"
+          ],
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CEFTRIAXONE": {
+        "SIR": {
+          "R": 1,
+          "S": 3
+        },
+        "mic": {
+          "R": [
+            "=>64"
+          ],
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CIPROFLOXACIN": {
+        "SIR": {
+          "I": 1,
+          "S": 3
+        },
+        "mic": {
+          "I": [
+            "2"
+          ],
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "GENTAMICIN": {
+        "SIR": {
+          "R": 1,
+          "S": 3
+        },
+        "mic": {
+          "R": [
+            "=>16"
+          ],
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "MEROPENEM": {
+        "SIR": {
+          "S": 4
+        },
+        "mic": {
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "NITROFURANTOIN": {
+        "SIR": {
+          "S": 2
+        },
+        "mic": {
+          "S": [
+            "<=16"
+          ]
+        }
+      },
+      "PIPERACILLIN/TAZO": {
+        "SIR": {
+          "S": 3
+        },
+        "mic": {
+          "S": [
+            "<=4"
+          ]
+        }
+      },
+      "TOBRAMYCIN": {
+        "SIR": {
+          "I": 1,
+          "S": 3
+        },
+        "mic": {
+          "I": [
+            "8"
+          ],
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "TRIMETHOPRIM/SULFA": {
+        "SIR": {
+          "R": 1,
+          "S": 3
+        },
+        "mic": {
+          "R": [
+            "=>16"
+          ],
+          "S": [
+            "<=1"
+          ]
+        }
+      }
+    },
+    "ENTEROBACTER CLOACAE COMPLEX": {
+      "AMIKACIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "16"
+          ]
+        }
+      },
+      "CEFEPIME": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "32"
+          ]
+        }
+      },
+      "CEFTAZIDIME": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "16"
+          ]
+        }
+      },
+      "CEFTRIAXONE": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>64"
+          ]
+        }
+      },
+      "CIPROFLOXACIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>4"
+          ]
+        }
+      },
+      "GENTAMICIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>16"
+          ]
+        }
+      },
+      "MEROPENEM": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "PIPERACILLIN/TAZO": {
+        "SIR": {
+          "I": 1
+        },
+        "mic": {
+          "I": [
+            "64"
+          ]
+        }
+      },
+      "TOBRAMYCIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>16"
+          ]
+        }
+      },
+      "TRIMETHOPRIM/SULFA": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>16"
+          ]
+        }
+      }
+    },
+    "ENTEROCOCCUS FAECALIS": {
+      "AMPICILLIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=2"
+          ]
+        }
+      },
+      "NITROFURANTOIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=16"
+          ]
+        }
+      },
+      "TETRACYCLINE": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>16"
+          ]
+        }
+      },
+      "VANCOMYCIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "2"
+          ]
+        }
+      }
+    },
+    "ENTEROCOCCUS FAECIUM": {
+      "AMPICILLIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>32"
+          ]
+        }
+      },
+      "DAPTOMYCIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": []
+        }
+      },
+      "LINEZOLID": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "2"
+          ]
+        }
+      },
+      "PENICILLIN G": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>64"
+          ]
+        }
+      },
+      "VANCOMYCIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>32"
+          ]
+        }
+      }
+    },
+    "ENTEROCOCCUS SP.": {
+      "AMPICILLIN": {
+        "SIR": {
+          "S": 11,
+          "R": 3
+        },
+        "mic": {
+          "R": [
+            "=>32"
+          ],
+          "S": [
+            "0.5",
+            "<=2"
+          ]
+        }
+      },
+      "LINEZOLID": {
+        "SIR": {
+          "S": 3
+        },
+        "mic": {
+          "S": [
+            "1",
+            "2"
+          ]
+        }
+      },
+      "NITROFURANTOIN": {
+        "SIR": {
+          "S": 9,
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "128"
+          ],
+          "S": [
+            "32",
+            "<=16"
+          ]
+        }
+      },
+      "PENICILLIN G": {
+        "SIR": {
+          "R": 1,
+          "S": 2
+        },
+        "mic": {
+          "R": [
+            "=>64"
+          ],
+          "S": [
+            "<=0.12"
+          ]
+        }
+      },
+      "TETRACYCLINE": {
+        "SIR": {
+          "R": 10,
+          "S": 1
+        },
+        "mic": {
+          "R": [
+            "=>16",
+            "=>32"
+          ],
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "VANCOMYCIN": {
+        "SIR": {
+          "S": 11,
+          "R": 3
+        },
+        "mic": {
+          "R": [
+            "=>32"
+          ],
+          "S": [
+            "1",
+            "2",
+            "<=0.5"
+          ]
+        }
+      }
+    },
+    "ESCHERICHIA COLI": {
+      "AMIKACIN": {
+        "SIR": {
+          "S": 2
+        },
+        "mic": {
+          "S": [
+            "8",
+            "<=2"
+          ]
+        }
+      },
+      "AMPICILLIN": {
+        "SIR": {
+          "S": 15,
+          "R": 8
+        },
+        "mic": {
+          "R": [
+            "=>32"
+          ],
+          "S": [
+            "4",
+            "8",
+            "<=2"
+          ]
+        }
+      },
+      "AMPICILLIN/SULBACTAM": {
+        "SIR": {
+          "S": 17,
+          "R": 6
+        },
+        "mic": {
+          "R": [
+            "=>32"
+          ],
+          "S": [
+            "4",
+            "8",
+            "<=2"
+          ]
+        }
+      },
+      "CEFAZOLIN": {
+        "SIR": {
+          "S": 17,
+          "R": 6
+        },
+        "mic": {
+          "R": [
+            "16",
+            "=>64"
+          ],
+          "S": [
+            "<=4"
+          ]
+        }
+      },
+      "CEFEPIME": {
+        "SIR": {
+          "S": 20,
+          "R": 2,
+          "I": 1
+        },
+        "mic": {
+          "I": [
+            "16"
+          ],
+          "R": [],
+          "S": [
+            "2",
+            "<=1"
+          ]
+        }
+      },
+      "CEFTAZIDIME": {
+        "SIR": {
+          "S": 19,
+          "R": 4
+        },
+        "mic": {
+          "R": [
+            "16"
+          ],
+          "S": [
+            "4",
+            "<=1"
+          ]
+        }
+      },
+      "CEFTRIAXONE": {
+        "SIR": {
+          "S": 18,
+          "R": 5
+        },
+        "mic": {
+          "R": [
+            "16",
+            "32",
+            "=>64"
+          ],
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CIPROFLOXACIN": {
+        "SIR": {
+          "S": 17,
+          "R": 6
+        },
+        "mic": {
+          "R": [
+            "=>4"
+          ],
+          "S": [
+            "0.5",
+            "<=0.25"
+          ]
+        }
+      },
+      "GENTAMICIN": {
+        "SIR": {
+          "S": 21,
+          "R": 2
+        },
+        "mic": {
+          "R": [
+            "=>16"
+          ],
+          "S": [
+            "2",
+            "<=1"
+          ]
+        }
+      },
+      "MEROPENEM": {
+        "SIR": {
+          "S": 23
+        },
+        "mic": {
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "NITROFURANTOIN": {
+        "SIR": {
+          "S": 16
+        },
+        "mic": {
+          "S": [
+            "32",
+            "<=16"
+          ]
+        }
+      },
+      "PIPERACILLIN/TAZO": {
+        "SIR": {
+          "S": 21
+        },
+        "mic": {
+          "S": [
+            "8",
+            "<=4"
+          ]
+        }
+      },
+      "TOBRAMYCIN": {
+        "SIR": {
+          "S": 19,
+          "R": 3,
+          "I": 1
+        },
+        "mic": {
+          "I": [
+            "8"
+          ],
+          "R": [
+            "=>16"
+          ],
+          "S": [
+            "2",
+            "<=1"
+          ]
+        }
+      },
+      "TRIMETHOPRIM/SULFA": {
+        "SIR": {
+          "S": 19,
+          "R": 4
+        },
+        "mic": {
+          "R": [
+            "=>16"
+          ],
+          "S": [
+            "<=1"
+          ]
+        }
+      }
+    },
+    "KLEBSIELLA OXYTOCA": {
+      "AMPICILLIN/SULBACTAM": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "4"
+          ]
+        }
+      },
+      "CEFAZOLIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "16"
+          ]
+        }
+      },
+      "CEFEPIME": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CEFTAZIDIME": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CEFTRIAXONE": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CIPROFLOXACIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "GENTAMICIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "MEROPENEM": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "NITROFURANTOIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "32"
+          ]
+        }
+      },
+      "PIPERACILLIN/TAZO": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=4"
+          ]
+        }
+      },
+      "TOBRAMYCIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "TRIMETHOPRIM/SULFA": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      }
+    },
+    "KLEBSIELLA PNEUMONIAE": {
+      "AMIKACIN": {
+        "SIR": {
+          "S": 2
+        },
+        "mic": {
+          "S": [
+            "<=2"
+          ]
+        }
+      },
+      "AMPICILLIN/SULBACTAM": {
+        "SIR": {
+          "S": 9,
+          "I": 1,
+          "R": 2
+        },
+        "mic": {
+          "I": [
+            "16"
+          ],
+          "R": [
+            "=>32"
+          ],
+          "S": [
+            "4",
+            "8",
+            "<=2"
+          ]
+        }
+      },
+      "CEFAZOLIN": {
+        "SIR": {
+          "S": 9,
+          "R": 3
+        },
+        "mic": {
+          "R": [
+            "=>64"
+          ],
+          "S": [
+            "<=4"
+          ]
+        }
+      },
+      "CEFEPIME": {
+        "SIR": {
+          "S": 9,
+          "I": 2,
+          "R": 1
+        },
+        "mic": {
+          "I": [
+            "8"
+          ],
+          "R": [],
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CEFTAZIDIME": {
+        "SIR": {
+          "S": 10,
+          "I": 1,
+          "R": 1
+        },
+        "mic": {
+          "I": [
+            "8"
+          ],
+          "R": [
+            "16"
+          ],
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CEFTRIAXONE": {
+        "SIR": {
+          "S": 9,
+          "R": 3
+        },
+        "mic": {
+          "R": [
+            "=>64"
+          ],
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CIPROFLOXACIN": {
+        "SIR": {
+          "S": 10,
+          "I": 1,
+          "R": 1
+        },
+        "mic": {
+          "I": [
+            "2"
+          ],
+          "R": [
+            "=>4"
+          ],
+          "S": [
+            "0.5",
+            "<=0.25"
+          ]
+        }
+      },
+      "GENTAMICIN": {
+        "SIR": {
+          "S": 10,
+          "R": 2
+        },
+        "mic": {
+          "R": [
+            "=>16"
+          ],
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "MEROPENEM": {
+        "SIR": {
+          "S": 12
+        },
+        "mic": {
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "NITROFURANTOIN": {
+        "SIR": {
+          "S": 2,
+          "I": 4
+        },
+        "mic": {
+          "I": [
+            "64"
+          ],
+          "S": [
+            "32",
+            "<=16"
+          ]
+        }
+      },
+      "PIPERACILLIN/TAZO": {
+        "SIR": {
+          "S": 12
+        },
+        "mic": {
+          "S": [
+            "16",
+            "8",
+            "<=4"
+          ]
+        }
+      },
+      "TOBRAMYCIN": {
+        "SIR": {
+          "S": 9,
+          "I": 2,
+          "R": 1
+        },
+        "mic": {
+          "I": [
+            "8"
+          ],
+          "R": [
+            "=>16"
+          ],
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "TRIMETHOPRIM/SULFA": {
+        "SIR": {
+          "S": 9,
+          "R": 3
+        },
+        "mic": {
+          "R": [
+            "=>16"
+          ],
+          "S": [
+            "<=1"
+          ]
+        }
+      }
+    },
+    "LACTOBACILLUS SPECIES": {
+      "AMPICILLIN": {
+        "SIR": {
+          "S": 2
+        },
+        "mic": {
+          "S": [
+            "1",
+            "2"
+          ]
+        }
+      },
+      "GENTAMICIN": {
+        "SIR": {
+          "S": 2
+        },
+        "mic": {
+          "S": [
+            "2"
+          ]
+        }
+      },
+      "PENICILLIN G": {
+        "SIR": {
+          "S": 2
+        },
+        "mic": {
+          "S": [
+            "0.5",
+            "1"
+          ]
+        }
+      }
+    },
+    "MORGANELLA MORGANII": {
+      "CEFEPIME": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CEFTAZIDIME": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": []
+        }
+      },
+      "CEFTRIAXONE": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CIPROFLOXACIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "GENTAMICIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "MEROPENEM": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "NITROFURANTOIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "128"
+          ]
+        }
+      },
+      "PIPERACILLIN/TAZO": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=4"
+          ]
+        }
+      },
+      "TOBRAMYCIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "TRIMETHOPRIM/SULFA": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      }
+    },
+    "NON-FERMENTER, NOT PSEUDOMONAS AERUGINOSA": {
+      "AMIKACIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "8"
+          ]
+        }
+      },
+      "CEFEPIME": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": []
+        }
+      },
+      "CEFTAZIDIME": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>32"
+          ]
+        }
+      },
+      "CEFTRIAXONE": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=4"
+          ]
+        }
+      },
+      "CIPROFLOXACIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>4"
+          ]
+        }
+      },
+      "GENTAMICIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>16"
+          ]
+        }
+      },
+      "IMIPENEM": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "LEVOFLOXACIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": []
+        }
+      },
+      "MEROPENEM": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": []
+        }
+      },
+      "PIPERACILLIN/TAZO": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=8"
+          ]
+        }
+      },
+      "TETRACYCLINE": {
+        "SIR": {
+          "I": 1
+        },
+        "mic": {
+          "I": [
+            "8"
+          ]
+        }
+      },
+      "TOBRAMYCIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>16"
+          ]
+        }
+      },
+      "TRIMETHOPRIM/SULFA": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": []
+        }
+      }
+    },
+    "PROTEUS MIRABILIS": {
+      "AMPICILLIN": {
+        "SIR": {
+          "S": 2,
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>32"
+          ],
+          "S": [
+            "<=2"
+          ]
+        }
+      },
+      "AMPICILLIN/SULBACTAM": {
+        "SIR": {
+          "S": 2,
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>32"
+          ],
+          "S": [
+            "<=2"
+          ]
+        }
+      },
+      "CEFAZOLIN": {
+        "SIR": {
+          "R": 2
+        },
+        "mic": {
+          "R": [
+            "16",
+            "8"
+          ]
+        }
+      },
+      "CEFEPIME": {
+        "SIR": {
+          "S": 3
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CEFTAZIDIME": {
+        "SIR": {
+          "S": 3
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CEFTRIAXONE": {
+        "SIR": {
+          "S": 3
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CIPROFLOXACIN": {
+        "SIR": {
+          "S": 3
+        },
+        "mic": {
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "GENTAMICIN": {
+        "SIR": {
+          "S": 3
+        },
+        "mic": {
+          "S": [
+            "2",
+            "<=1"
+          ]
+        }
+      },
+      "MEROPENEM": {
+        "SIR": {
+          "S": 3
+        },
+        "mic": {
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "PIPERACILLIN/TAZO": {
+        "SIR": {
+          "S": 3
+        },
+        "mic": {
+          "S": [
+            "<=4"
+          ]
+        }
+      },
+      "TOBRAMYCIN": {
+        "SIR": {
+          "S": 3
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "TRIMETHOPRIM/SULFA": {
+        "SIR": {
+          "S": 2,
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>16"
+          ],
+          "S": [
+            "<=1"
+          ]
+        }
+      }
+    },
+    "PROTEUS VULGARIS GROUP": {
+      "AMPICILLIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>32"
+          ]
+        }
+      },
+      "AMPICILLIN/SULBACTAM": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "8"
+          ]
+        }
+      },
+      "CEFAZOLIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>64"
+          ]
+        }
+      },
+      "CEFEPIME": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CEFTAZIDIME": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CEFTRIAXONE": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CIPROFLOXACIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "GENTAMICIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "LEVOFLOXACIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=0.12"
+          ]
+        }
+      },
+      "MEROPENEM": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "NITROFURANTOIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "128"
+          ]
+        }
+      },
+      "PIPERACILLIN/TAZO": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=4"
+          ]
+        }
+      },
+      "TOBRAMYCIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "TRIMETHOPRIM/SULFA": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      }
+    },
+    "PROVIDENCIA STUARTII": {
+      "CEFEPIME": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CEFTAZIDIME": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CEFTRIAXONE": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CIPROFLOXACIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "GENTAMICIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "MEROPENEM": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "NITROFURANTOIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "256"
+          ]
+        }
+      },
+      "PIPERACILLIN/TAZO": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=4"
+          ]
+        }
+      },
+      "TOBRAMYCIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "TRIMETHOPRIM/SULFA": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      }
+    },
+    "PSEUDOMONAS AERUGINOSA": {
+      "AMIKACIN": {
+        "SIR": {
+          "S": 2
+        },
+        "mic": {
+          "S": [
+            "<=2"
+          ]
+        }
+      },
+      "CEFEPIME": {
+        "SIR": {
+          "S": 13,
+          "I": 1
+        },
+        "mic": {
+          "I": [
+            "16"
+          ],
+          "S": [
+            "2",
+            "4",
+            "<=1"
+          ]
+        }
+      },
+      "CEFTAZIDIME": {
+        "SIR": {
+          "R": 2,
+          "S": 11,
+          "I": 1
+        },
+        "mic": {
+          "I": [
+            "16"
+          ],
+          "R": [
+            "32"
+          ],
+          "S": [
+            "2",
+            "4",
+            "<=1"
+          ]
+        }
+      },
+      "CIPROFLOXACIN": {
+        "SIR": {
+          "S": 12,
+          "R": 1,
+          "I": 1
+        },
+        "mic": {
+          "I": [
+            "2"
+          ],
+          "R": [
+            "=>4"
+          ],
+          "S": [
+            "1",
+            "<=0.25"
+          ]
+        }
+      },
+      "GENTAMICIN": {
+        "SIR": {
+          "S": 12,
+          "R": 2
+        },
+        "mic": {
+          "R": [
+            "=>16"
+          ],
+          "S": [
+            "4",
+            "<=1"
+          ]
+        }
+      },
+      "MEROPENEM": {
+        "SIR": {
+          "S": 13,
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "8"
+          ],
+          "S": [
+            "0.5",
+            "1",
+            "<=0.25"
+          ]
+        }
+      },
+      "PIPERACILLIN/TAZO": {
+        "SIR": {
+          "I": 1,
+          "S": 12,
+          "R": 1
+        },
+        "mic": {
+          "I": [],
+          "R": [],
+          "S": [
+            "16",
+            "8",
+            "<=4"
+          ]
+        }
+      },
+      "TOBRAMYCIN": {
+        "SIR": {
+          "S": 11,
+          "I": 3
+        },
+        "mic": {
+          "I": [
+            "8"
+          ],
+          "S": [
+            "<=1"
+          ]
+        }
+      }
+    },
+    "SERRATIA MARCESCENS": {
+      "CEFEPIME": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CEFTAZIDIME": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CEFTRIAXONE": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "CIPROFLOXACIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "GENTAMICIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "MEROPENEM": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "NITROFURANTOIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "256"
+          ]
+        }
+      },
+      "TOBRAMYCIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "2"
+          ]
+        }
+      },
+      "TRIMETHOPRIM/SULFA": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      }
+    },
+    "STAPH AUREUS COAG +": {
+      "CLINDAMYCIN": {
+        "SIR": {
+          "R": 9,
+          "S": 11
+        },
+        "mic": {
+          "R": [
+            "=>8"
+          ],
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "ERYTHROMYCIN": {
+        "SIR": {
+          "R": 10,
+          "I": 1,
+          "S": 9
+        },
+        "mic": {
+          "I": [
+            "1"
+          ],
+          "R": [
+            "=>8"
+          ],
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "GENTAMICIN": {
+        "SIR": {
+          "S": 20
+        },
+        "mic": {
+          "S": [
+            "<=0.5"
+          ]
+        }
+      },
+      "LEVOFLOXACIN": {
+        "SIR": {
+          "R": 9,
+          "S": 10
+        },
+        "mic": {
+          "R": [
+            "4",
+            "=>8"
+          ],
+          "S": [
+            "0.25",
+            "0.5",
+            "1",
+            "<=0.12"
+          ]
+        }
+      },
+      "OXACILLIN": {
+        "SIR": {
+          "R": 9,
+          "S": 11
+        },
+        "mic": {
+          "R": [
+            "=>4"
+          ],
+          "S": [
+            "0.5",
+            "<=0.25"
+          ]
+        }
+      },
+      "RIFAMPIN": {
+        "SIR": {
+          "S": 8,
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>32"
+          ],
+          "S": [
+            "<=0.5"
+          ]
+        }
+      },
+      "TETRACYCLINE": {
+        "SIR": {
+          "S": 17,
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>16"
+          ],
+          "S": [
+            "<=1"
+          ]
+        }
+      },
+      "TRIMETHOPRIM/SULFA": {
+        "SIR": {
+          "S": 20
+        },
+        "mic": {
+          "S": [
+            "<=0.5"
+          ]
+        }
+      },
+      "VANCOMYCIN": {
+        "SIR": {
+          "S": 9
+        },
+        "mic": {
+          "S": [
+            "1",
+            "<=0.5"
+          ]
+        }
+      }
+    },
+    "STAPHYLOCOCCUS, COAGULASE NEGATIVE": {
+      "CLINDAMYCIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": []
+        }
+      },
+      "ERYTHROMYCIN": {
+        "SIR": {
+          "R": 2
+        },
+        "mic": {
+          "R": [
+            "=>8"
+          ]
+        }
+      },
+      "GENTAMICIN": {
+        "SIR": {
+          "S": 2
+        },
+        "mic": {
+          "S": [
+            "4",
+            "<=0.5"
+          ]
+        }
+      },
+      "LEVOFLOXACIN": {
+        "SIR": {
+          "S": 1,
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "4"
+          ],
+          "S": [
+            "<=0.12"
+          ]
+        }
+      },
+      "NITROFURANTOIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=16"
+          ]
+        }
+      },
+      "OXACILLIN": {
+        "SIR": {
+          "R": 2
+        },
+        "mic": {
+          "R": [
+            "0.5",
+            "=>4"
+          ]
+        }
+      },
+      "RIFAMPIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=0.5"
+          ]
+        }
+      },
+      "TETRACYCLINE": {
+        "SIR": {
+          "S": 2
+        },
+        "mic": {
+          "S": [
+            "2"
+          ]
+        }
+      },
+      "VANCOMYCIN": {
+        "SIR": {
+          "S": 2
+        },
+        "mic": {
+          "S": [
+            "2",
+            "<=0.5"
+          ]
+        }
+      }
+    },
+    "STENOTROPHOMONAS MALTOPHILIA": {
+      "TRIMETHOPRIM/SULFA": {
+        "SIR": {
+          "S": 2
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      }
+    },
+    "STREPTOCOCCUS ANGINOSUS": {
+      "CEFTRIAXONE": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "0.5"
+          ]
+        }
+      },
+      "CLINDAMYCIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": []
+        }
+      },
+      "ERYTHROMYCIN": {
+        "SIR": {
+          "R": 1
+        },
+        "mic": {
+          "R": [
+            "=>8"
+          ]
+        }
+      },
+      "PENICILLIN G": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "0.12"
+          ]
+        }
+      },
+      "VANCOMYCIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "1"
+          ]
+        }
+      }
+    },
+    "STREPTOCOCCUS ANGINOSUS (MILLERI) GROUP": {
+      "CEFTRIAXONE": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "0.5"
+          ]
+        }
+      },
+      "CLINDAMYCIN": {
+        "SIR": {
+          "R": 1,
+          "S": 5
+        },
+        "mic": {
+          "R": [],
+          "S": []
+        }
+      },
+      "ERYTHROMYCIN": {
+        "SIR": {
+          "R": 2,
+          "S": 4
+        },
+        "mic": {
+          "R": [
+            "4",
+            "=>8"
+          ],
+          "S": [
+            "0.25",
+            "<=0.25"
+          ]
+        }
+      },
+      "LEVOFLOXACIN": {
+        "SIR": {
+          "S": 2,
+          "R": 1
+        },
+        "mic": {
+          "R": [],
+          "S": [
+            "0.5",
+            "1"
+          ]
+        }
+      },
+      "PENICILLIN G": {
+        "SIR": {
+          "S": 6
+        },
+        "mic": {
+          "S": [
+            "0.06",
+            "0.5",
+            "<=0.06"
+          ]
+        }
+      },
+      "VANCOMYCIN": {
+        "SIR": {
+          "S": 6
+        },
+        "mic": {
+          "S": [
+            "1",
+            "<=1"
+          ]
+        }
+      }
+    },
+    "STREPTOCOCCUS PNEUMONIAE": {
+      "CEFTRIAXONE": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=0.06"
+          ]
+        }
+      },
+      "ERYTHROMYCIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "LEVOFLOXACIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "1"
+          ]
+        }
+      },
+      "OXACILLIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": []
+        }
+      },
+      "PENICILLIN G": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=0.06"
+          ]
+        }
+      },
+      "TRIMETHOPRIM/SULFA": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=0.5"
+          ]
+        }
+      },
+      "VANCOMYCIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=1"
+          ]
+        }
+      }
+    },
+    "VIRIDANS STREPTOCOCCI": {
+      "CEFTRIAXONE": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "<=0.12"
+          ]
+        }
+      },
+      "CLINDAMYCIN": {
+        "SIR": {
+          "R": 1,
+          "S": 3
+        },
+        "mic": {
+          "R": [],
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "ERYTHROMYCIN": {
+        "SIR": {
+          "R": 3,
+          "S": 1
+        },
+        "mic": {
+          "R": [
+            "2",
+            "=>8"
+          ],
+          "S": [
+            "<=0.25"
+          ]
+        }
+      },
+      "LEVOFLOXACIN": {
+        "SIR": {
+          "S": 1
+        },
+        "mic": {
+          "S": [
+            "1"
+          ]
+        }
+      },
+      "PENICILLIN G": {
+        "SIR": {
+          "S": 3,
+          "I": 2
+        },
+        "mic": {
+          "I": [
+            "0.25",
+            "0.5"
+          ],
+          "S": [
+            "<=0.06"
+          ]
+        }
+      },
+      "VANCOMYCIN": {
+        "SIR": {
+          "S": 4
+        },
+        "mic": {
+          "S": [
+            "0.5",
+            "<=1"
+          ]
+        }
+      }
+    }
+  },
+  "gram_stain_phrases": {
+    "NO POLYMORPHONUCLEAR LEUKOCYTES SEEN. NO MICROORGANISMS SEEN.": 29,
+    "1+ (<1 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. NO MICROORGANISMS SEEN.": 12,
+    "1+ (<1 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. NO MICROORGANISMS SEEN. This is a concentrated smear made by cytospin method, please refer to hematology for a quantitative white blood cell count.": 7,
+    "3+ (5-10 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. NO MICROORGANISMS SEEN.": 6,
+    ">25 PMNs and >10 epithelial cells/100X field. Gram stain indicates extensive contamination with upper respiratory secretions. Bacterial culture results are invalid. PLEASE SUBMIT ANOTHER SPECIMEN.": 6,
+    "NO POLYMORPHONUCLEAR LEUKOCYTES SEEN. NO MICROORGANISMS SEEN. This is a concentrated smear made by cytospin method, please refer to hematology for a quantitative white blood cell count.": 6,
+    "2+ (1-5 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. NO MICROORGANISMS SEEN. This is a concentrated smear made by cytospin method, please refer to hematology for a quantitative white blood cell count.": 5,
+    ">25 PMNs and <10 epithelial cells/100X field. NO MICROORGANISMS SEEN.": 4,
+    "2+ (1-5 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. NO MICROORGANISMS SEEN.": 3,
+    "4+ (>10 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. NO MICROORGANISMS SEEN.": 3,
+    "10-25 PMNs and >10 epithelial cells/100X field. Gram stain indicates extensive contamination with upper respiratory secretions. Bacterial culture results are invalid. PLEASE SUBMIT ANOTHER SPECIMEN.": 3,
+    "<10 PMNs and >10 epithelial cells/100X field. Gram stain indicates extensive contamination with upper respiratory secretions. Bacterial culture results are invalid. PLEASE SUBMIT ANOTHER SPECIMEN.": 2,
+    ">25 PMNs and <10 epithelial cells/100X field. 4+ (>10 per 1000X FIELD): GRAM NEGATIVE ROD(S).": 2,
+    "4+ (>10 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. NO MICROORGANISMS SEEN. This is a concentrated smear made by cytospin method, please refer to hematology for a quantitative white blood cell count.": 2,
+    "<10 PMNs and <10 epithelial cells/100X field. NO MICROORGANISMS SEEN. QUALITY OF SPECIMEN CANNOT BE ASSESSED.": 2,
+    ">25 PMNs and <10 epithelial cells/100X field. 1+ (<1 per 1000X FIELD): GRAM NEGATIVE ROD(S).": 2,
+    "1+ (<1 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. NO MICROORGANISMS SEEN. SMEAR REVIEWED; RESULTS CONFIRMED.": 1,
+    "1+ (<1 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. 2+ (1-5 per 1000X FIELD): GRAM POSITIVE COCCI. IN PAIRS AND CLUSTERS.": 1,
+    "2+ (1-5 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. NO MICROORGANISMS SEEN. SMEAR REVIEWED; RESULTS CONFIRMED.": 1,
+    ">25 PMNs and <10 epithelial cells/100X field. 1+ (<1 per 1000X FIELD): GRAM POSITIVE COCCI. IN PAIRS AND CLUSTERS.": 1,
+    ">25 PMNs and <10 epithelial cells/100X field. 2+ (1-5 per 1000X FIELD): GRAM POSITIVE COCCI. IN PAIRS AND CLUSTERS.": 1,
+    "1+ (<1 per 1000X FIELD): POLYMORPHONUCLEAR LEUKOCYTES. 1+ (<1 per 1000X FIELD): GRAM POSITIVE COCCI. IN PAIRS AND CLUSTERS.": 1
+  }
+}

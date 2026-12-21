@@ -1,0 +1,40 @@
+{
+  "mode": "dev",
+  "seed": 42,
+  "n_reports": 1000,
+  "type_mix": {
+    "blood": 0.253,
+    "fluid": 0.059,
+    "mrsa_screen": 0.08,
+    "respiratory": 0.168,
+    "tissue": 0.045,
+    "urine": 0.279,
+    "wound": 0.116
+  },
+  "positivity_overall": 0.432,
+  "positivity_by_type": {
+    "blood": 0.403,
+    "fluid": 0.339,
+    "mrsa_screen": 0.2,
+    "respiratory": 0.482,
+    "tissue": 0.889,
+    "urine": 0.384,
+    "wound": 0.569
+  },
+  "layouts": {
+    "standard": 260,
+    "compact": 270,
+    "comma": 234,
+    "reference_lab": 236
+  },
+  "tags": {
+    "abbreviation": 324,
+    "id_pending": 45,
+    "contamination": 64,
+    "negation": 64,
+    "corrected": 35,
+    "inferred_marker": 11,
+    "rejected_specimen": 8,
+    "ceph_r_without_esbl": 8
+  }
+}
